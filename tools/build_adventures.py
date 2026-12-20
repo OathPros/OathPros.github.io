@@ -85,8 +85,8 @@ def page(content, title, description, outing=None, section=''):
   <link rel="apple-touch-icon" href="{prefix}images/hobbit.png">
   {leaflet}
   <link rel="stylesheet" href="{prefix}guide.css?v=3">
-  <script defer src="{prefix}catalog.js?v=3"></script>
-  <script defer src="{prefix}guide.js?v=3"></script>
+  <script defer src="{prefix}catalog.js?v=4"></script>
+  <script defer src="{prefix}guide.js?v=4"></script>
 </head>
 <body data-view="{slug}">
 <a class="skip" href="#main">Skip to content</a>

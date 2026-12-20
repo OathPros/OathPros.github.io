@@ -156,7 +156,7 @@ const stage = id => `<label class="visit"><span>Visit</span><select data-visit="
 function addButton(id){
   return rows(id).every(s=>draft.stops.some(t=>t.id===s.id))?`<a class="soft" href="${root}planner/">In planner</a>`:button('+ Add to trip','add',id,'action')
 }
-function card(item){
+function card(item,quick=false){
   const {id,photo}=item, isOuting=!!item.places
   const r=route(rows(id))
   const name=item.title||item.name
@@ -166,7 +166,7 @@ function card(item){
     <div class="copy"><div class="area">${html(meta)}</div><h2>${html(name)}</h2>
     <div class="coffee">${html(item.subtitle||hoursText(item))}</div>
     <p>${html(item.vibe||item.blurb)}</p>
-    <div class="stats">${isOuting?`<span>${r.km.toLocaleString('en-CA')} km round trip · ${fmt(r.drive)} driving</span><span>${timeSummary(r)}</span>`:`<span>${item.drive!=null?item.km+' km · '+fmt(item.drive)+' drive · ':''}${fmt(item.minutes)} here</span>`}</div>
+    <div class="stats">${isOuting||quick?`<span>${r.km.toLocaleString('en-CA')} km round trip · ${fmt(r.drive)} driving</span><span>${timeSummary(r)}</span>`:`<span>${item.drive!=null?item.km+' km · '+fmt(item.drive)+' drive · ':''}${fmt(item.minutes)} here</span>`}</div>
     ${isOuting&&r.clash?'<small class="clash">Outside regular hours at this departure</small>':''}
     </div></a>${bookmark(id,name)}<div class="cardbar">${addButton(id)}${stage(id)}</div></article>`
 }
@@ -190,7 +190,7 @@ const filters=()=>`<div class="tools">
   </div></details>
   ${view?`<label class="check"><input type="checkbox" id="open">Open now</label>${button('Near me','locate')}`:`<label class="check"><input type="checkbox" id="open">Fits listed hours</label>`}
   ${button('Reset','reset','','textbtn')}</div>`
-let near=null, map, pins, matches=[]
+let near=null, map, pins, matches=[], quickStops=[]
 function renderMap(list){
   if(!window.L){
     $('map').hidden=true
@@ -253,11 +253,25 @@ function filterList(){
   }).sort((a,b)=>sort==='name'?(a.title||a.name).localeCompare(b.title||b.name):sort==='time'?duration(a)-duration(b):(dist(a)-dist(b))*(sort==='far'?-1:1))
   $('result').textContent=matches.length+(view?' place':' outing')+(matches.length===1?'':'s')
   $('hint').textContent=view?(near?'Within 25 km as the crow flies. ':'')+'Drives from Waterloo · Typical hours only. Open now excludes unknown hours.':'Estimated round trip from Waterloo including stops · Eastern time'
-  $('grid').innerHTML=matches.length?matches.map(card).join(''):`<div id="empty"><h2>No matches</h2><p>Try fewer filters${view?'.':' or look for a single stop.'}</p>${button('Clear filters','reset')}${view?'':'<a href="places/">Explore places</a>'}</div>`
+  $('grid').innerHTML=matches.length?matches.map(i=>card(i)).join(''):`<div id="empty"><h2>No matches</h2><p>Try fewer filters${view?'.':' or look for a single stop.'}</p>${button('Clear filters','reset')}${view?'':'<a href="places/">Explore places</a>'}</div>`
+  quickStops=[]
+  if(!view&&!matches.length&&!kind&&!q&&budget!=='long'&&(budget||draft.by)){
+    quickStops=all.filter(p=>{
+      const r=route(rows(p.id))
+      return r.known&&!r.multi&&r.fits&&!r.clash&&(!budget||r.total<=+budget)&&
+        (!limit||p.drive<=limit)&&(!value('vibe')||p.vibes.includes(value('vibe')))&&
+        (!value('status')||visits[p.id]===value('status'))
+    }).sort((a,b)=>route(rows(a.id)).total-route(rows(b.id)).total).slice(0,6)
+    if(quickStops.length){
+      $('result').textContent='Short stops that fit'
+      $('hint').textContent='No full outings fit. These single stops include the drive back to Waterloo.'
+      $('grid').innerHTML=quickStops.map(p=>card(p,true)).join('')
+    }
+  }
   if(view==='map')renderMap(matches)
 }
 function surprise(){
-  const options=matches.filter(i=>view?hoursAt(i,minutes(current()))!==false:!route(rows(i.id)).clash&&(i.kind!=='Road trips'||$('budget').value==='long'))
+  const options=quickStops.length?quickStops:matches.filter(i=>view?hoursAt(i,minutes(current()))!==false:!route(rows(i.id)).clash&&(i.kind!=='Road trips'||$('budget').value==='long'))
   if(!options.length)return notice('Nothing fits right now. Try another departure time or change the filters.')
   location.href=url(options[Math.floor(Math.random()*options.length)].id)
 }
@@ -332,7 +346,7 @@ function add(stops,go=false){
   else notice('Added to trip · <a href="'+root+'planner/">View planner</a>')
 }
 function extend(stops){
-  const choice=nearby(stops).find(c=>c.close&&!c.clash&&c.r.fits&&c.extra<=120&&!c.p.private&&!stops.some(s=>places.get(s.id).kind===c.p.kind))
+  const choice=nearby(stops).find(c=>c.close&&!c.clash&&!c.r.clash&&c.r.fits&&c.extra<=120&&!c.p.private&&!stops.some(s=>places.get(s.id).kind===c.p.kind))
   if(!choice)return notice('No extra stop fits nearby. Try changing your times or pick a stop yourself.')
   if(view==='planner'){
     draft.stops=choice.next
@@ -415,7 +429,7 @@ function savedPage(){
   const list=[...unique([...saved,...Object.keys(visits)])].map(id=>places.get(id)||outings.get(id)).filter(Boolean)
   $('app').innerHTML=title('Saved','Bookmarks, visits and private trips stay in this browser.')+
     trips.map((t,i)=>`<section class="line"><div><h2>${html(t.name)}</h2><p>${t.stops.map(s=>html(places.get(s.id).name)).join(' · ')}</p></div><div class="actions">${button('Open trip','restore',i,'action') }${button('Delete','forget',i)}</div></section>`).join('')+
-    `<h2 class="section">Outings &amp; places</h2><div id="grid">${list.length?list.map(card).join(''):'<p>Tap a bookmark or mark a visit to keep it here.</p>'}</div>`
+    `<h2 class="section">Outings &amp; places</h2><div id="grid">${list.length?list.map(i=>card(i)).join(''):'<p>Tap a bookmark or mark a visit to keep it here.</p>'}</div>`
 }
 function editor(p={}){
   const input=(name,label,required=false,type='text',extra='')=>`<label>${label}<input name="${name}" type="${type}" ${required?'required':''} value="${html(p[name])}" ${extra}></label>`
