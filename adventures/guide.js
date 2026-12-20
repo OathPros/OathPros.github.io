@@ -30,10 +30,11 @@ function render() {
   get('saved').toggleAttribute('aria-current', onlySaved)
   get(onlySaved ? 'saved' : 'browse').setAttribute('aria-current', 'page')
   const query = fold(get('query').value)
+  const kind = get('kind').value
   const limit = Number(get('limit').value)
   let total = 0
   for (const card of cards) {
-    card.hidden = (onlySaved && !saved.has(card.dataset.id)) ||
+    card.hidden = (kind && kind !== card.dataset.kind) || (onlySaved && !saved.has(card.dataset.id)) ||
       (limit > 0 && Number(card.dataset.time) > limit) || !catalogue.get(card).includes(query)
     if (!card.hidden) total++
   }
@@ -71,10 +72,10 @@ for (const button of buttons) {
 }
 if (cards.length) {
   document.querySelector('.filters').hidden = false
-  get('query').oninput = get('limit').onchange = render
+  get('query').oninput = get('limit').onchange = get('kind').onchange = render
   get('sort').onchange = sortCards
   get('empty').querySelector('button').onclick = () => {
-    get('query').value = get('limit').value = ''
+    get('query').value = get('kind').value = get('limit').value = ''
     history.replaceState(null, '', location.pathname)
     render()
     get('query').focus()
@@ -90,3 +91,17 @@ function refresh() {
 window.addEventListener('pageshow', refresh)
 window.addEventListener('storage', refresh)
 render()
+
+// Keep the text and route available if a photo source is offline.
+for (const image of document.querySelectorAll('.cover img, .scene')) {
+  const unavailable = () => {
+    if (image.classList.contains('scene')) {
+      image.closest('.intro').classList.add('no-photo')
+      image.hidden = true
+    } else {
+      image.closest('.cover').hidden = true
+    }
+  }
+  image.addEventListener('error', unavailable)
+  if (image.complete && !image.naturalWidth) unavailable()
+}

@@ -148,3 +148,18 @@ aside p{margin-top:10px}
   .order select,select{padding-left:4px;font-size:14px}
   .actions .action{width:100%}
 }
+.intro.no-photo{grid-template-columns:1fr}
+.stop h2 + p{margin:12px 0 0}
+[data-id="sulphur-spring"] img,[data-place="sulphur-spring"] .scene{object-position:12% center}
+[data-id="stoney-island"] img,[data-place="stoney-island"] .scene{object-position:85% center}
+[data-id="little-pebbles"] img{object-position:center 61%}
+@media(max-width:940px){
+  .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .search{grid-column:1/-1}
+  .filters select{width:100%}
+}
+@media(max-width:620px){
+  .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .search,#kind{grid-column:1/-1}
+}
+.hero p{text-wrap:balance}

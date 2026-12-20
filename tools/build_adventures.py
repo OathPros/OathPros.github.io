@@ -8,7 +8,7 @@ root = Path(__file__).resolve().parents[1] / "adventures"
 outings = sorted(json.loads((root / "outings.json").read_text()), key=lambda item: item["km"])
 base = "https://lukegagliardi.com/adventures/"
 origin = "Waterloo Public Square, Waterloo, Ontario, Canada"
-reel = "https://www.instagram.com/reel/DgFsbwNRuJl/"
+
 paths = {
     'book': 'M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15',
     'save': 'M5 3h14v18l-7-4-7 4Z',
@@ -28,18 +28,28 @@ def drive(o):
     hours, mins = divmod(o['minutes'], 60)
     return ' '.join(filter(None, [f'{hours} hr' if hours else '', f'{mins} min' if mins else '']))
 
-def maps(destination, start=None, via=None):
-    params = {'api': 1, 'destination': destination + ', Ontario, Canada', 'travelmode': 'driving'}
+def maps(destination, start=None, via=None, province='Ontario', mode='driving'):
+    def locate(address):
+        return address + ('' if address.endswith(province) else ', ' + province) + ', Canada'
+    params = {'api': 1, 'destination': locate(destination), 'travelmode': mode}
     if start:
         params['origin'] = start
     if via:
-        params['waypoints'] = via + ', Ontario, Canada'
+        params['waypoints'] = locate(via)
     return 'https://www.google.com/maps/dir/?' + escape(urlencode(params))
 
 def save(o, large=False):
     return f'''<button hidden class="save{' action' if large else ''}" data-save="{o['id']}" aria-label="Save {escape(o['title'])}" aria-pressed="false">{icon('save')}{'<span>Save</span>' if large else ''}</button>'''
 
-def page(content, title, description, slug=''):
+def page(content, title, description, outing=None):
+    slug = outing['id'] if outing else ''
+    image = escape(outing['photo']['url']) if outing else base + 'images/guide.webp'
+    if outing:
+        pic = outing['photo']
+        footer = (f'Inspired by <a href="https://www.instagram.com/reel/{outing["reel"]}/">{escape(outing["creator"])}</a>'
+                  f' · Photo via <a href="{escape(pic["source"])}">{escape(pic["credit"])}</a>')
+    else:
+        footer = 'Adventures from <a href="https://lukegagliardi.com/">Luke Gagliardi</a>'
     prefix = '../' if slug else './'
     url = base + (slug + '/' if slug else '')
     title = escape(title) + ' | Adventures'
@@ -57,11 +67,11 @@ def page(content, title, description, slug=''):
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{base}images/{slug or 'guide'}.webp">
+  <meta property="og:image" content="{image}">
   <link rel="icon" type="image/png" href="{prefix}images/hobbit.png">
   <link rel="apple-touch-icon" href="{prefix}images/hobbit.png">
-  <link rel="stylesheet" href="{prefix}guide.css">
-  <script defer src="{prefix}guide.js"></script>
+  <link rel="stylesheet" href="{prefix}guide.css?v=2">
+  <script defer src="{prefix}guide.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -73,7 +83,7 @@ def page(content, title, description, slug=''):
   </nav>
 </div></header>
 <main id="main">{content}</main>
-<footer class="wrap">Coffee and trail pairings by <a href="{reel}">@pinesanddines</a> · Illustrations inspired by the routes</footer>
+<footer class="wrap">{footer}</footer>
 </body>
 </html>
 '''
@@ -81,15 +91,15 @@ def page(content, title, description, slug=''):
 def card(o):
     e = {k: escape(str(v)) for k,v in o.items()}
     return f'''
-  <article data-id="{e['id']}" data-km="{e['km']}" data-time="{e['minutes']}">
+  <article data-id="{e['id']}" data-kind="{e['kind']}" data-km="{e['km']}" data-time="{e['minutes']}">
     <a class="card" href="{e['id']}/">
-      <div class="cover"><img src="images/{e['id']}.webp" alt="" width="621" height="412"></div>
+      <div class="cover"><img src="{escape(o['photo']['url'])}" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
       <div class="copy">
         <div class="area">{icon('pin')}{e['area']}</div>
         <h2>{e['title']}</h2>
-        <div class="coffee">{icon('cup')}{e['cafe']}</div>
+        <div class="coffee">{icon(o['stops'][0]['icon'])}{e['subtitle']}</div>
         <p>{e['vibe']}</p>
-        <div class="stats"><span>{icon('car')}~{e['km']} km</span><span>{icon('time')}{drive(o)} drive</span></div>
+        <div class="stats"><span>{icon('car')}~{o['km']:,} km</span><span>{icon('time')}{drive(o)} drive</span></div>
       </div>
     </a>
     {save(o)}
@@ -97,76 +107,91 @@ def card(o):
 
 def detail(o):
     e = {k: escape(str(v)) for k,v in o.items()}
-    full = maps(o['trailAddress'], origin, o['coffeeAddress'])
+    province = o.get('province', 'Ontario')
+    addresses = [stop['address'] for stop in o['stops'] if stop.get('mode', 'driving') == 'driving' and 'address' in stop]
+    full = maps(addresses[-1], origin, addresses[0] if len(addresses) > 1 else None, province)
     steps = ''
-    for key, name, symbol, label in [('coffee','cafe','cup','Café'), ('trail','title','tree','Trail')]:
-        addr = key + 'Address'
+    for stop in o['stops']:
+        addr = stop.get('address')
+        location = directions = ''
+        if addr:
+            location = f'<address>{escape(addr)}</address>'
+            if stop.get('mode') == 'walking':
+                url = maps(addr, addresses[0] + ', ' + province + ', Canada', province=province, mode='walking')
+                label = 'Walking directions'
+            else:
+                url = maps(addr, province=province)
+                label = 'Directions'
+            directions = f'<a href="{url}" aria-label="{label} to {escape(addr)}">{label}</a>'
         steps += f'''
     <section class="stop">
-      <h2>{icon(symbol)}{e[name]}</h2>
-      <address>{e[addr]}</address>
-      <p>{e[key]}</p>
-      <div class="links"><a href="{maps(o[addr])}">Directions to the {label.lower()}</a>
-      <a href="{e[key+'Url']}">{label} information</a></div>
+      <h2>{icon(stop['icon'])}{escape(stop['name'])}</h2>
+      {location}
+      <p>{escape(stop['details'])}</p>
+      <div class="links">{directions}<a href="{escape(stop['url'])}">{escape(stop['link'])}</a></div>
     </section>'''
+    facts = ''.join(f'<div><dt>{escape(label)}</dt><dd>{escape(value)}</dd></div>' for label,value in o['facts'])
     content = f'''
-<div class="wrap detail">
+<div class="wrap detail" data-place="{o['id']}">
   <a class="back" href="../">{icon('book')}All outings</a>
   <div class="intro">
-    <img class="scene" src="../images/{o['id']}.webp" alt="">
+    <img class="scene" src="{escape(o['photo']['url'])}" referrerpolicy="no-referrer" alt="{escape(o['photo']['alt'])}">
     <div>
       <div class="area">{icon('pin')}{e['area']}</div>
       <h1>{e['title']}</h1>
-      <div class="coffee">{icon('cup')}{e['cafe']}</div>
+      <div class="coffee">{icon(o['stops'][0]['icon'])}{e['subtitle']}</div>
       <p>{e['vibe']}</p>
       <div class="actions"><a class="action" href="{full}">{icon('map')}Route from Waterloo</a>{save(o,True)}</div>
     </div>
   </div>
   <dl>
-    <div><dt>Waterloo to café</dt><dd>~{o['km']} km · {drive(o)}</dd></div>
-    <div><dt>Drive to trail</dt><dd>{e['transfer']}</dd></div>
-    <div><dt>On foot</dt><dd>{e['walk']}</dd></div>
-    <div><dt>Including return</dt><dd>{e['budget']}</dd></div>
+    <div><dt>From Waterloo</dt><dd>~{o['km']:,} km · {drive(o)}</dd></div>
+    {facts}
   </dl>
-  <p class="fine">Estimates from Uptown Waterloo. The route ends at the trailhead. Allow extra time for traffic and stops.</p>
+  <p class="fine">Driving estimates are one way from Uptown Waterloo to the first stop. Allow extra time for traffic and breaks.</p>
   <div class="stops">{steps}</div>
   <aside><h2>Field notes</h2><p>{e['note']}</p></aside>
 </div>'''
-    return page(content, o['title'] + ' & ' + o['cafe'], o['vibe'], o['id'])
+    return page(content, o['title'] + ' · ' + o['subtitle'], o['vibe'], o)
 
 assert len(set(o['id'] for o in outings)) == len(outings)
 for o in outings:
-    assert (root / 'images' / (o['id'] + '.webp')).is_file()
+    assert o['photo']['url'].startswith('https://') and o['photo']['credit']
     folder = root / o['id']
     folder.mkdir(exist_ok=True)
     (folder / 'index.html').write_text(detail(o), encoding='utf8')
 
 home = f'''
 <section class="hero"><div class="wrap">
-  <div class="eyebrow">Ontario field guide</div>
-  <h1>Coffee &amp; trails</h1>
-  <p>Pick a trail, grab a coffee and leave room for second breakfast.</p>
+  <div class="eyebrow">Field guide from Waterloo</div>
+  <h1>There &amp; back</h1>
+  <p>Coffee, trails and the occasional thousand-kilometre detour.</p>
 </div></section>
 <div class="wrap">
   <div class="filters" hidden>
-    <label class="search">{icon('search')}<input type="search" id="query" placeholder="Search trails, cafés or towns" aria-label="Search trails, cafés or towns"></label>
-    <select id="limit" aria-label="Maximum drive to café">
+    <label class="search">{icon('search')}<input type="search" id="query" placeholder="Search outings or towns" aria-label="Search outings or towns"></label>
+    <select id="kind" aria-label="Outing type">
+      <option value="">All outings</option>
+      {''.join(f'<option>{escape(k)}</option>' for k in sorted(set(o['kind'] for o in outings)))}
+    </select>
+    <select id="limit" aria-label="Maximum drive to first stop">
       <option value="">Any drive time</option>
       <option value="30">Up to 30 min</option>
       <option value="60">Up to 1 hour</option>
       <option value="90">Up to 1½ hours</option>
+      <option value="120">Up to 2 hours</option>
     </select>
     <label class="order">{icon('sort')}<select aria-label="Sort outings" id="sort">
       <option value="near">Nearest first</option>
       <option value="far">Farthest first</option>
-      <option value="name">Trail name</option>
+      <option value="name">Name</option>
     </select></label>
   </div>
   <div class="summary"><strong role="status" id="result">{len(outings)} outings</strong>
-    <span>Estimated drive from Uptown Waterloo to the café</span>
+    <span>Estimated drive from Uptown Waterloo to the first stop</span>
   </div>
   <div id="grid">{''.join(map(card, outings))}
   </div>
   <div id="empty" hidden><p></p><button class="action">Show all outings</button></div>
 </div>'''
-(root / 'index.html').write_text(page(home, 'Coffee & trails', 'Plan a day trip from Waterloo, Ontario. Pair a local café with a walk, with drive times, field notes and directions for both stops.'), encoding='utf8')
+(root / 'index.html').write_text(page(home, 'There & back', 'Find cafés, hikes, bakeries and road trips from Waterloo, Ontario. Browse real photos, drive times and directions for every outing.'), encoding='utf8')

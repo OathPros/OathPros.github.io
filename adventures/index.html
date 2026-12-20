@@ -4,18 +4,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Coffee &amp; trails | Adventures</title>
+  <title>There &amp; back | Adventures</title>
   <meta name="theme-color" content="#29182f">
-  <meta name="description" content="Plan a day trip from Waterloo, Ontario. Pair a local café with a walk, with drive times, field notes and directions for both stops.">
+  <meta name="description" content="Find cafés, hikes, bakeries and road trips from Waterloo, Ontario. Browse real photos, drive times and directions for every outing.">
   <link rel="canonical" href="https://lukegagliardi.com/adventures/">
-  <meta property="og:title" content="Coffee &amp; trails | Adventures">
-  <meta property="og:description" content="Plan a day trip from Waterloo, Ontario. Pair a local café with a walk, with drive times, field notes and directions for both stops.">
+  <meta property="og:title" content="There &amp; back | Adventures">
+  <meta property="og:description" content="Find cafés, hikes, bakeries and road trips from Waterloo, Ontario. Browse real photos, drive times and directions for every outing.">
   <meta property="og:url" content="https://lukegagliardi.com/adventures/">
   <meta property="og:image" content="https://lukegagliardi.com/adventures/images/guide.webp">
   <link rel="icon" type="image/png" href="./images/hobbit.png">
   <link rel="apple-touch-icon" href="./images/hobbit.png">
-  <link rel="stylesheet" href="./guide.css">
-  <script defer src="./guide.js"></script>
+  <link rel="stylesheet" href="./guide.css?v=2">
+  <script defer src="./guide.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,32 +28,37 @@
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
-  <div class="eyebrow">Ontario field guide</div>
-  <h1>Coffee &amp; trails</h1>
-  <p>Pick a trail, grab a coffee and leave room for second breakfast.</p>
+  <div class="eyebrow">Field guide from Waterloo</div>
+  <h1>There &amp; back</h1>
+  <p>Coffee, trails and the occasional thousand-kilometre detour.</p>
 </div></section>
 <div class="wrap">
   <div class="filters" hidden>
-    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></svg><input type="search" id="query" placeholder="Search trails, cafés or towns" aria-label="Search trails, cafés or towns"></label>
-    <select id="limit" aria-label="Maximum drive to café">
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></svg><input type="search" id="query" placeholder="Search outings or towns" aria-label="Search outings or towns"></label>
+    <select id="kind" aria-label="Outing type">
+      <option value="">All outings</option>
+      <option>Coffee &amp; trails</option><option>Food &amp; drink</option><option>Road trips</option><option>Town walks</option>
+    </select>
+    <select id="limit" aria-label="Maximum drive to first stop">
       <option value="">Any drive time</option>
       <option value="30">Up to 30 min</option>
       <option value="60">Up to 1 hour</option>
       <option value="90">Up to 1½ hours</option>
+      <option value="120">Up to 2 hours</option>
     </select>
     <label class="order"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h12M3 18h6"/></svg><select aria-label="Sort outings" id="sort">
       <option value="near">Nearest first</option>
       <option value="far">Farthest first</option>
-      <option value="name">Trail name</option>
+      <option value="name">Name</option>
     </select></label>
   </div>
-  <div class="summary"><strong role="status" id="result">5 outings</strong>
-    <span>Estimated drive from Uptown Waterloo to the café</span>
+  <div class="summary"><strong role="status" id="result">10 outings</strong>
+    <span>Estimated drive from Uptown Waterloo to the first stop</span>
   </div>
   <div id="grid">
-  <article data-id="health-valley" data-km="6" data-time="15">
+  <article data-id="health-valley" data-kind="Coffee &amp; trails" data-km="6" data-time="15">
     <a class="card" href="health-valley/">
-      <div class="cover"><img src="images/health-valley.webp" alt="" width="621" height="412"></div>
+      <div class="cover"><img src="https://www.woolwich.ca/media/alnlqkls/2023-10-19-health-valley-trail-1.jpg?format=webp&amp;height=1200&amp;v=1dae1eb4cf15720&amp;width=1600" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
       <div class="copy">
         <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Waterloo &amp; St. Jacobs</div>
         <h2>Health Valley Trail</h2>
@@ -64,9 +69,22 @@
     </a>
     <button hidden class="save" data-save="health-valley" aria-label="Save Health Valley Trail" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
   </article>
-  <article data-id="tiffany-falls" data-km="65" data-time="60">
+  <article data-id="impressions" data-kind="Food &amp; drink" data-km="51" data-time="45">
+    <a class="card" href="impressions/">
+      <div class="cover"><img src="https://images.squarespace-cdn.com/content/v1/64ac74694b7eb90007f4db2f/1765916066267-XXNOSMBHRDP0EJJ9LII0/unnamed%2B%282%29.jpg?format=750w" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
+      <div class="copy">
+        <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Listowel</div>
+        <h2>Impressions Bakery Café</h2>
+        <div class="coffee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h14v6q0 5-5 5H8q-5 0-5-5ZM17 9h2a3 3 0 0 1 0 6h-2M6 2v2m4-2v2m4-2v2M2 22h16"/></svg>Fry pies &amp; house-roasted coffee</div>
+        <p>A Saturday bakery run with a very real chance of coming home with a box on your lap. Start with a fry pie and split a doughnut.</p>
+        <div class="stats"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 6 4h12l3 6v9H3Zm0 0h18m-15 4h2m8 0h2M5 19v2m14-2v2"/></svg>~51 km</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>45 min drive</span></div>
+      </div>
+    </a>
+    <button hidden class="save" data-save="impressions" aria-label="Save Impressions Bakery Café" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
+  </article>
+  <article data-id="tiffany-falls" data-kind="Coffee &amp; trails" data-km="65" data-time="60">
     <a class="card" href="tiffany-falls/">
-      <div class="cover"><img src="images/tiffany-falls.webp" alt="" width="621" height="412"></div>
+      <div class="cover"><img src="https://images.curiocity.com/uploads/2025/04/tiffany-falls.jpg?format=auto&amp;h=653&amp;w=980" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
       <div class="copy">
         <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Hamilton &amp; Ancaster</div>
         <h2>Tiffany Falls</h2>
@@ -77,9 +95,9 @@
     </a>
     <button hidden class="save" data-save="tiffany-falls" aria-label="Save Tiffany Falls" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
   </article>
-  <article data-id="kerncliff" data-km="70" data-time="65">
+  <article data-id="kerncliff" data-kind="Coffee &amp; trails" data-km="70" data-time="65">
     <a class="card" href="kerncliff/">
-      <div class="cover"><img src="images/kerncliff.webp" alt="" width="621" height="412"></div>
+      <div class="cover"><img src="https://nature.mcmaster.ca/app/uploads/2020/12/ba194416-be3b-48d7-8ad2-300a7144567d.jpg" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
       <div class="copy">
         <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Burlington</div>
         <h2>Kerncliff Park</h2>
@@ -90,9 +108,22 @@
     </a>
     <button hidden class="save" data-save="kerncliff" aria-label="Save Kerncliff Park" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
   </article>
-  <article data-id="sulphur-spring" data-km="95" data-time="85">
+  <article data-id="village-square" data-kind="Town walks" data-km="75" data-time="70">
+    <a class="card" href="village-square/">
+      <div class="cover"><img src="https://assets.metrolinx.com/image/upload/s--ItGZERLc--/c_limit%2Cf_auto%2Cq_auto%2Cw_3840/v1/Images/GO/GO%20brand/Winter%202025-26/Burl_DVS" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
+      <div class="copy">
+        <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Burlington</div>
+        <h2>Village Square</h2>
+        <div class="coffee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h14v6q0 5-5 5H8q-5 0-5-5ZM17 9h2a3 3 0 0 1 0 6h-2M6 2v2m4-2v2m4-2v2M2 22h16"/></svg>Lola by Buvette &amp; the waterfront</div>
+        <p>Red brick, a bright red phone box and a coffee date by the lake. Arrive before dusk and walk back through the square after the lights come on.</p>
+        <div class="stats"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 6 4h12l3 6v9H3Zm0 0h18m-15 4h2m8 0h2M5 19v2m14-2v2"/></svg>~75 km</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>1 hr 10 min drive</span></div>
+      </div>
+    </a>
+    <button hidden class="save" data-save="village-square" aria-label="Save Village Square" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
+  </article>
+  <article data-id="sulphur-spring" data-kind="Coffee &amp; trails" data-km="95" data-time="85">
     <a class="card" href="sulphur-spring/">
-      <div class="cover"><img src="images/sulphur-spring.webp" alt="" width="621" height="412"></div>
+      <div class="cover"><img src="https://www.saugeenconservation.ca/media/mrqgox0w/2.jpg?width=3000&amp;height=1000&amp;v=1dccc09c16b9f20&amp;format=webp" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
       <div class="copy">
         <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Neustadt &amp; Hanover</div>
         <h2>Sulphur Spring</h2>
@@ -103,9 +134,35 @@
     </a>
     <button hidden class="save" data-save="sulphur-spring" aria-label="Save Sulphur Spring" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
   </article>
-  <article data-id="stoney-island" data-km="125" data-time="115">
+  <article data-id="little-pebbles" data-kind="Food &amp; drink" data-km="105" data-time="85">
+    <a class="card" href="little-pebbles/">
+      <div class="cover"><img src="https://images.squarespace-cdn.com/content/v1/53c331c1e4b080b39b0c5d2b/1770335173911-Y0CPMX1ETX51GBPPON00/WhatsApp+Image+2024-03-11+at+2.44.46+PM+%281%29.jpeg?format=1500w" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
+      <div class="copy">
+        <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Toronto</div>
+        <h2>Little Pebbles</h2>
+        <div class="coffee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h14v6q0 5-5 5H8q-5 0-5-5ZM17 9h2a3 3 0 0 1 0 6h-2M6 2v2m4-2v2m4-2v2M2 22h16"/></svg>Apple crumble crème brûlée</div>
+        <p>Crack through a lid of caramelized sugar into custard and warm apple crumble. A good excuse for a winter wander through Kensington Market.</p>
+        <div class="stats"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 6 4h12l3 6v9H3Zm0 0h18m-15 4h2m8 0h2M5 19v2m14-2v2"/></svg>~105 km</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>1 hr 25 min drive</span></div>
+      </div>
+    </a>
+    <button hidden class="save" data-save="little-pebbles" aria-label="Save Little Pebbles" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
+  </article>
+  <article data-id="pinecroft" data-kind="Food &amp; drink" data-km="110" data-time="95">
+    <a class="card" href="pinecroft/">
+      <div class="cover"><img src="https://images.squarespace-cdn.com/content/v1/5e610da11f98b051e5a14795/1583938407344-JS0RG2W9OCPF1BSI4QT4/Porch.jpg?format=1500w" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
+      <div class="copy">
+        <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Aylmer</div>
+        <h2>Pinecroft</h2>
+        <div class="coffee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h14v6q0 5-5 5H8q-5 0-5-5ZM17 9h2a3 3 0 0 1 0 6h-2M6 2v2m4-2v2m4-2v2M2 22h16"/></svg>Lunch at the Green Frog Tearoom</div>
+        <p>A log cabin, a pond and a bowl of chicken and dumplings. Go with someone you can spend two hours at lunch with.</p>
+        <div class="stats"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 6 4h12l3 6v9H3Zm0 0h18m-15 4h2m8 0h2M5 19v2m14-2v2"/></svg>~110 km</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>1 hr 35 min drive</span></div>
+      </div>
+    </a>
+    <button hidden class="save" data-save="pinecroft" aria-label="Save Pinecroft" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
+  </article>
+  <article data-id="stoney-island" data-kind="Coffee &amp; trails" data-km="125" data-time="115">
     <a class="card" href="stoney-island/">
-      <div class="cover"><img src="images/stoney-island.webp" alt="" width="621" height="412"></div>
+      <div class="cover"><img src="https://www.saugeenconservation.ca/media/fh5hreuz/sti2.jpg?rxy=0.5635916422350502,0.801820933417389&amp;width=3000&amp;height=1000&amp;v=1dcce9afcd141d0&amp;format=webp" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
       <div class="copy">
         <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Kintail &amp; Kincardine</div>
         <h2>Stoney Island</h2>
@@ -116,9 +173,22 @@
     </a>
     <button hidden class="save" data-save="stoney-island" aria-label="Save Stoney Island" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
   </article>
+  <article data-id="la-malbaie" data-kind="Road trips" data-km="1050" data-time="720">
+    <a class="card" href="la-malbaie/">
+      <div class="cover"><img src="https://cms.tourisme-charlevoix.com/files/images/_720x392_crop_center-center_none/515370/ville-la-malbaie-vue-drone-fleuve.webp" alt="" referrerpolicy="no-referrer" width="700" height="400"></div>
+      <div class="copy">
+        <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Charlevoix, Québec</div>
+        <h2>La Malbaie</h2>
+        <div class="coffee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3Zm7-3v15m6-12v15"/></svg>A Charlevoix road trip</div>
+        <p>The long one. Follow the St. Lawrence past Québec City to a bay where the hills come right down to the water.</p>
+        <div class="stats"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 6 4h12l3 6v9H3Zm0 0h18m-15 4h2m8 0h2M5 19v2m14-2v2"/></svg>~1,050 km</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg>12 hr drive</span></div>
+      </div>
+    </a>
+    <button hidden class="save" data-save="la-malbaie" aria-label="Save La Malbaie" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
+  </article>
   </div>
   <div id="empty" hidden><p></p><button class="action">Show all outings</button></div>
 </div></main>
-<footer class="wrap">Coffee and trail pairings by <a href="https://www.instagram.com/reel/DgFsbwNRuJl/">@pinesanddines</a> · Illustrations inspired by the routes</footer>
+<footer class="wrap">Adventures from <a href="https://lukegagliardi.com/">Luke Gagliardi</a></footer>
 </body>
 </html>

@@ -3,75 +3,510 @@
     "id": "health-valley",
     "title": "Health Valley Trail",
     "area": "Waterloo & St. Jacobs",
-    "cafe": "Camellia Bake Shop",
-    "coffeeAddress": "305 Northfield Dr E, Waterloo",
-    "trailAddress": "35 Albert St E, St. Jacobs",
-    "coffeeUrl": "https://www.camelliabakeshop.ca/contact",
-    "trailUrl": "https://www.woolwich.ca/explore-play/recreation-programs/parks-and-trails/woolwich-trails/",
-    "km": 6, "minutes": 15, "transfer": "10–15 min", "walk": "45–90 min", "budget": "2–3 hours",
+    "km": 6,
+    "minutes": 15,
     "vibe": "A slow morning for two. Split a pastry, walk the river and see if you can spot the face in the Wise Old Oak.",
-    "coffee": "Start with a latte and a look through the pastry case. If second breakfast needs to be a proper meal, try the smoked salmon croissant. Camellia lists Wednesday through Sunday hours.",
-    "trail": "Take the level path out of St. Jacobs along the Conestogo River. Beyond Arthur Street the gravel gives way to stretches of grass, woods and boardwalk. The whole trail is 5.1 km one way, so set a turnaround time if you want a shorter walk.",
-    "note": "The path gets muddy after rain and has no winter maintenance. Close the farm gates behind you. Give yourself extra time if you’re going all the way to the carved oak."
+    "note": "The path gets muddy after rain and has no winter maintenance. Close the farm gates behind you. Give yourself extra time if you’re going all the way to the carved oak.",
+    "kind": "Coffee & trails",
+    "reel": "DgFsbwNRuJl",
+    "creator": "@pinesanddines",
+    "subtitle": "Camellia Bake Shop",
+    "stops": [
+      {
+        "name": "Camellia Bake Shop",
+        "address": "305 Northfield Dr E, Waterloo",
+        "details": "Start with a latte and a look through the pastry case. If second breakfast needs to be a proper meal, try the smoked salmon croissant. Camellia lists Wednesday through Sunday hours.",
+        "url": "https://www.camelliabakeshop.ca/contact",
+        "link": "Café information",
+        "icon": "cup"
+      },
+      {
+        "name": "Health Valley Trail",
+        "address": "35 Albert St E, St. Jacobs",
+        "details": "Take the level path out of St. Jacobs along the Conestogo River. Beyond Arthur Street the gravel gives way to stretches of grass, woods and boardwalk. The whole trail is 5.1 km one way, so set a turnaround time if you want a shorter walk.",
+        "url": "https://www.woolwich.ca/explore-play/recreation-programs/parks-and-trails/woolwich-trails/",
+        "link": "Trail information",
+        "icon": "tree"
+      }
+    ],
+    "facts": [
+      [
+        "Drive to trail",
+        "10–15 min"
+      ],
+      [
+        "On foot",
+        "45–90 min"
+      ],
+      [
+        "Including return",
+        "2–3 hours"
+      ]
+    ],
+    "photo": {
+      "url": "https://www.woolwich.ca/media/alnlqkls/2023-10-19-health-valley-trail-1.jpg?format=webp&height=1200&v=1dae1eb4cf15720&width=1600",
+      "credit": "Township of Woolwich",
+      "source": "https://www.woolwich.ca/explore-play/recreation-programs/parks-and-trails/",
+      "alt": "The Conestogo River winding through the autumn trees in St. Jacobs"
+    }
   },
   {
     "id": "tiffany-falls",
     "title": "Tiffany Falls",
     "area": "Hamilton & Ancaster",
-    "cafe": "Phin Coffee Bar",
-    "coffeeAddress": "791 King St W, Hamilton",
-    "trailAddress": "Tiffany Falls Conservation Area, Wilson St E, Ancaster",
-    "coffeeUrl": "https://www.instagram.com/phincoffeebar/",
-    "trailUrl": "https://conservationhamilton.ca/conservation-areas/tiffany-falls/",
-    "km": 65, "minutes": 60, "transfer": "15–25 min", "walk": "25–40 min", "budget": "3–4 hours",
+    "km": 65,
+    "minutes": 60,
     "vibe": "A Westdale coffee date with a 21-metre waterfall for a finale. The walk is short enough to leave time for lunch.",
-    "coffee": "Take a seat at Phin on King Street West for espresso and a pastry. Finish your coffee here, then drive across town to the escarpment.",
-    "trail": "Follow the creek from the Wilson Street lot through the wooded ravine. It takes about 10 to 15 minutes to reach the viewing platform. Head back the same way. Spring melt brings the loudest show.",
-    "note": "The paid lot holds just 15 cars. Try a quiet weekday and check the posted time limit. If it’s full, use one of the conservation authority’s alternative lots and allow for a much longer hike."
+    "note": "The paid lot holds just 15 cars. Try a quiet weekday and check the posted time limit. If it’s full, use one of the conservation authority’s alternative lots and allow for a much longer hike.",
+    "kind": "Coffee & trails",
+    "reel": "DgFsbwNRuJl",
+    "creator": "@pinesanddines",
+    "subtitle": "Phin Coffee Bar",
+    "stops": [
+      {
+        "name": "Phin Coffee Bar",
+        "address": "791 King St W, Hamilton",
+        "details": "Take a seat at Phin on King Street West for espresso and a pastry. Finish your coffee here, then drive across town to the escarpment.",
+        "url": "https://www.instagram.com/phincoffeebar/",
+        "link": "Café information",
+        "icon": "cup"
+      },
+      {
+        "name": "Tiffany Falls",
+        "address": "Tiffany Falls Conservation Area, Wilson St E, Ancaster",
+        "details": "Follow the creek from the Wilson Street lot through the wooded ravine. It takes about 10 to 15 minutes to reach the viewing platform. Head back the same way. Spring melt brings the loudest show.",
+        "url": "https://conservationhamilton.ca/conservation-areas/tiffany-falls/",
+        "link": "Trail information",
+        "icon": "tree"
+      }
+    ],
+    "facts": [
+      [
+        "Drive to trail",
+        "15–25 min"
+      ],
+      [
+        "On foot",
+        "25–40 min"
+      ],
+      [
+        "Including return",
+        "3–4 hours"
+      ]
+    ],
+    "photo": {
+      "url": "https://images.curiocity.com/uploads/2025/04/tiffany-falls.jpg?format=auto&h=653&w=980",
+      "credit": "Curiocity",
+      "source": "https://curiocity.com/tiffany-falls-conservation-area-ontario/",
+      "alt": "Tiffany Falls framed by golden leaves and layers of exposed rock"
+    }
   },
   {
     "id": "kerncliff",
     "title": "Kerncliff Park",
     "area": "Burlington",
-    "cafe": "Peach Coffee Co.",
-    "coffeeAddress": "175 Plains Rd E, Unit 6, Burlington",
-    "trailAddress": "2198 Kerns Rd, Burlington",
-    "coffeeUrl": "https://peachcoffeeco.com/pages/visit-us",
-    "trailUrl": "https://www.burlington.ca/parks-and-facilities/details/?facilityId=TNT-COB-00000420-B28302B8-5D28-42D5-BB21-95CE8F3CFDFD",
-    "km": 70, "minutes": 65, "transfer": "10–15 min", "walk": "30–75 min", "budget": "3–4 hours",
+    "km": 70,
+    "minutes": 65,
     "vibe": "For the friend who stops to photograph every bird. A wooden walkway cuts through the marsh beneath old quarry walls.",
-    "coffee": "Use Peach’s Aldershot café on Plains Road East for this route. Grab a flat white or a latte, then head north to the old quarry on Kerns Road.",
-    "trail": "Start down by the marsh and take the wooden crossing slowly. Look for movement in the reeds. For a longer walk, follow the signed trails towards City View Park for views over Burlington and Lake Ontario.",
-    "note": "The short marsh walk and the uphill trails feel like two different outings. If everyone’s up for a climb, leave time to get back down to the Kerns Road entrance."
+    "note": "The short marsh walk and the uphill trails feel like two different outings. If everyone’s up for a climb, leave time to get back down to the Kerns Road entrance.",
+    "kind": "Coffee & trails",
+    "reel": "DgFsbwNRuJl",
+    "creator": "@pinesanddines",
+    "subtitle": "Peach Coffee Co.",
+    "stops": [
+      {
+        "name": "Peach Coffee Co.",
+        "address": "175 Plains Rd E, Unit 6, Burlington",
+        "details": "Use Peach’s Aldershot café on Plains Road East for this route. Grab a flat white or a latte, then head north to the old quarry on Kerns Road.",
+        "url": "https://peachcoffeeco.com/pages/visit-us",
+        "link": "Café information",
+        "icon": "cup"
+      },
+      {
+        "name": "Kerncliff Park",
+        "address": "2198 Kerns Rd, Burlington",
+        "details": "Start down by the marsh and take the wooden crossing slowly. Look for movement in the reeds. For a longer walk, follow the signed trails towards City View Park for views over Burlington and Lake Ontario.",
+        "url": "https://www.burlington.ca/parks-and-facilities/details/?facilityId=TNT-COB-00000420-B28302B8-5D28-42D5-BB21-95CE8F3CFDFD",
+        "link": "Trail information",
+        "icon": "tree"
+      }
+    ],
+    "facts": [
+      [
+        "Drive to trail",
+        "10–15 min"
+      ],
+      [
+        "On foot",
+        "30–75 min"
+      ],
+      [
+        "Including return",
+        "3–4 hours"
+      ]
+    ],
+    "photo": {
+      "url": "https://nature.mcmaster.ca/app/uploads/2020/12/ba194416-be3b-48d7-8ad2-300a7144567d.jpg",
+      "credit": "Nature at McMaster",
+      "source": "https://nature.mcmaster.ca/area/kerncliff-park/",
+      "alt": "Wooden walkways crossing the marsh at Kerncliff Park"
+    }
   },
   {
     "id": "sulphur-spring",
     "title": "Sulphur Spring",
     "area": "Neustadt & Hanover",
-    "cafe": "The Corner Studio Café",
-    "coffeeAddress": "366 David Winkler Pkwy, Unit 2, Neustadt",
-    "trailAddress": "261123 Grey Rd 28, Hanover",
-    "coffeeUrl": "https://www.instagram.com/thecornerstudiocafe/",
-    "trailUrl": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/sulphur-spring/",
-    "km": 95, "minutes": 85, "transfer": "5–10 min", "walk": "30–75 min", "budget": "4–5 hours",
+    "km": 95,
+    "minutes": 85,
     "vibe": "A small-town detour for curious people. Watch trout glide through spring water that stays at 9°C all year.",
-    "coffee": "Order a latte and pick something baked at The Corner in Neustadt. Give yourself a little time to wander the village before the short drive towards Hanover.",
-    "trail": "Start with the 400-metre Sulphur Spring Loop and stop at the trout ponds. For a longer walk, add the 1.2 km Hardwood Highland Trail. The network has more than 4.5 km to explore.",
-    "note": "That whiff of eggs near the water comes from the sulphur underground. Parking is $5 per vehicle. Check the café’s latest post before making the drive."
+    "note": "That whiff of eggs near the water comes from the sulphur underground. Parking is $5 per vehicle. Check the café’s latest post before making the drive.",
+    "kind": "Coffee & trails",
+    "reel": "DgFsbwNRuJl",
+    "creator": "@pinesanddines",
+    "subtitle": "The Corner Studio Café",
+    "stops": [
+      {
+        "name": "The Corner Studio Café",
+        "address": "366 David Winkler Pkwy, Unit 2, Neustadt",
+        "details": "Order a latte and pick something baked at The Corner in Neustadt. Give yourself a little time to wander the village before the short drive towards Hanover.",
+        "url": "https://www.instagram.com/thecornerstudiocafe/",
+        "link": "Café information",
+        "icon": "cup"
+      },
+      {
+        "name": "Sulphur Spring",
+        "address": "261123 Grey Rd 28, Hanover",
+        "details": "Start with the 400-metre Sulphur Spring Loop and stop at the trout ponds. For a longer walk, add the 1.2 km Hardwood Highland Trail. The network has more than 4.5 km to explore.",
+        "url": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/sulphur-spring/",
+        "link": "Trail information",
+        "icon": "tree"
+      }
+    ],
+    "facts": [
+      [
+        "Drive to trail",
+        "5–10 min"
+      ],
+      [
+        "On foot",
+        "30–75 min"
+      ],
+      [
+        "Including return",
+        "4–5 hours"
+      ]
+    ],
+    "photo": {
+      "url": "https://www.saugeenconservation.ca/media/mrqgox0w/2.jpg?width=3000&height=1000&v=1dccc09c16b9f20&format=webp",
+      "credit": "Saugeen Valley Conservation Authority",
+      "source": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/sulphur-spring/",
+      "alt": "Sunlight breaking through the trees beside a snowy footbridge at Sulphur Spring"
+    }
   },
   {
     "id": "stoney-island",
     "title": "Stoney Island",
     "area": "Kintail & Kincardine",
-    "cafe": "Coastal Coffee",
-    "coffeeAddress": "86252 Kintail Line, Goderich",
-    "trailAddress": "434 Bruce Rd 23, Tiverton",
-    "coffeeUrl": "https://coastalcoffeecompany.ca/",
-    "trailUrl": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/stoney-island/",
-    "km": 125, "minutes": 115, "transfer": "30–40 min", "walk": "60–90 min", "budget": "6–8 hours",
+    "km": 125,
+    "minutes": 115,
     "vibe": "A windows-down Lake Huron road trip. Start in a converted church and spend the afternoon among the pines above the shore.",
-    "coffee": "Head for the Kintail roastery in the old Presbyterian church. Ask what’s just been roasted and take a bag home. The café keeps limited seasonal hours, so check the Kintail schedule before setting out.",
-    "trail": "Drive north past Kincardine to Stoney Island Conservation Area. Pick a loop at the trail map and follow the little bridges over the creeks. There are over 6 km of trails, with ridges and bluffs overlooking Lake Huron.",
-    "note": "Day access is $5 per vehicle. Check for trail repairs before you go. In winter, plan for snowshoeing or cross-country skiing and follow the marked routes. Skiers have priority."
+    "note": "Day access is $5 per vehicle. Check for trail repairs before you go. In winter, plan for snowshoeing or cross-country skiing and follow the marked routes. Skiers have priority.",
+    "kind": "Coffee & trails",
+    "reel": "DgFsbwNRuJl",
+    "creator": "@pinesanddines",
+    "subtitle": "Coastal Coffee",
+    "stops": [
+      {
+        "name": "Coastal Coffee",
+        "address": "86252 Kintail Line, Goderich",
+        "details": "Head for the Kintail roastery in the old Presbyterian church. Ask what’s just been roasted and take a bag home. The café keeps limited seasonal hours, so check the Kintail schedule before setting out.",
+        "url": "https://coastalcoffeecompany.ca/",
+        "link": "Café information",
+        "icon": "cup"
+      },
+      {
+        "name": "Stoney Island",
+        "address": "434 Bruce Rd 23, Tiverton",
+        "details": "Drive north past Kincardine to Stoney Island Conservation Area. Pick a loop at the trail map and follow the little bridges over the creeks. There are over 6 km of trails, with ridges and bluffs overlooking Lake Huron.",
+        "url": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/stoney-island/",
+        "link": "Trail information",
+        "icon": "tree"
+      }
+    ],
+    "facts": [
+      [
+        "Drive to trail",
+        "30–40 min"
+      ],
+      [
+        "On foot",
+        "60–90 min"
+      ],
+      [
+        "Including return",
+        "6–8 hours"
+      ]
+    ],
+    "photo": {
+      "url": "https://www.saugeenconservation.ca/media/fh5hreuz/sti2.jpg?rxy=0.5635916422350502,0.801820933417389&width=3000&height=1000&v=1dcce9afcd141d0&format=webp",
+      "credit": "Saugeen Valley Conservation Authority",
+      "source": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/stoney-island/",
+      "alt": "A hiker on the wooded path at Stoney Island"
+    }
+  },
+  {
+    "id": "pinecroft",
+    "title": "Pinecroft",
+    "subtitle": "Lunch at the Green Frog Tearoom",
+    "area": "Aylmer",
+    "kind": "Food & drink",
+    "km": 110,
+    "minutes": 95,
+    "reel": "DfYzrxSuoSn",
+    "creator": "@unbound.traveller & @aswini_j_nair",
+    "vibe": "A log cabin, a pond and a bowl of chicken and dumplings. Go with someone you can spend two hours at lunch with.",
+    "facts": [
+      [
+        "Lunch",
+        "1–1½ hours"
+      ],
+      [
+        "Pottery shop",
+        "20–30 min"
+      ],
+      [
+        "Including return",
+        "5–6 hours"
+      ]
+    ],
+    "stops": [
+      {
+        "name": "The Green Frog Tearoom",
+        "address": "8122 Rogers Rd, Aylmer",
+        "details": "Ask for a table by the windows overlooking the pond. The kitchen bakes its own bread and rolls, so order something you can dunk them in. Chicken and dumplings would be my pick.",
+        "url": "https://www.pinecroft.ca/reservations",
+        "link": "Request a table",
+        "icon": "cup"
+      },
+      {
+        "name": "Pottery & gift shop",
+        "details": "Leave a little time to look through the pottery before you head home. The shop is on the same property, so you can stay parked and take the long way back to the car through the pines.",
+        "url": "https://www.pinecroft.ca/",
+        "link": "Pinecroft hours",
+        "icon": "tree"
+      }
+    ],
+    "note": "Book ahead for lunch. Pinecroft takes same-day and next-day requests by phone at 519-773-3435. The tearoom closes for January and February, and December hours vary.",
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e610da11f98b051e5a14795/1583938407344-JS0RG2W9OCPF1BSI4QT4/Porch.jpg?format=1500w",
+      "credit": "Pinecroft",
+      "source": "https://www.pinecroft.ca/",
+      "alt": "Pinecroft’s timber dining room overlooking the woods"
+    }
+  },
+  {
+    "id": "little-pebbles",
+    "title": "Little Pebbles",
+    "subtitle": "Apple crumble crème brûlée",
+    "area": "Toronto",
+    "kind": "Food & drink",
+    "km": 105,
+    "minutes": 85,
+    "reel": "DgnEzsORAtP",
+    "creator": "@littlepebblesto",
+    "vibe": "Crack through a lid of caramelized sugar into custard and warm apple crumble. A good excuse for a winter wander through Kensington Market.",
+    "facts": [
+      [
+        "Dessert stop",
+        "30–45 min"
+      ],
+      [
+        "Best time",
+        "Winter"
+      ],
+      [
+        "Including return",
+        "4–5 hours"
+      ]
+    ],
+    "stops": [
+      {
+        "name": "The winter special",
+        "address": "160 Baldwin St, Unit 8, Toronto",
+        "details": "The draw here is the contrast between the crisp sugar, the smooth crème brûlée and the crumble underneath. Order it while you’re there so you get the first crack at the top. The route starts you at the Baldwin Street bakery in Kensington Market.",
+        "url": "https://www.instagram.com/reel/DgnEzsORAtP/",
+        "link": "See the dessert",
+        "icon": "cup"
+      },
+      {
+        "name": "Before the drive",
+        "details": "Little Pebbles also has a board game café at 540 College Street. The winter announcement leaves the branch unspecified. Ask which counter has the apple crumble before choosing your stop.",
+        "url": "https://little-pebbles.com/",
+        "link": "Check both locations",
+        "icon": "pin"
+      }
+    ],
+    "note": "The apple crumble crème brûlée is a limited winter special. If it’s gone, pick a pastry from the case and take a lap through the market.",
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/53c331c1e4b080b39b0c5d2b/1770335173911-Y0CPMX1ETX51GBPPON00/WhatsApp+Image+2024-03-11+at+2.44.46+PM+%281%29.jpeg?format=1500w",
+      "credit": "Little Pebbles",
+      "source": "https://little-pebbles.com/",
+      "alt": "A golden, flaky croissant at Little Pebbles"
+    }
+  },
+  {
+    "id": "village-square",
+    "title": "Village Square",
+    "subtitle": "Lola by Buvette & the waterfront",
+    "area": "Burlington",
+    "kind": "Town walks",
+    "km": 75,
+    "minutes": 70,
+    "reel": "DghtdXKsz8l",
+    "creator": "@ontarioweekender",
+    "vibe": "Red brick, a bright red phone box and a coffee date by the lake. Arrive before dusk and walk back through the square after the lights come on.",
+    "facts": [
+      [
+        "Walk to pier",
+        "10–15 min"
+      ],
+      [
+        "Exploring",
+        "1–2 hours"
+      ],
+      [
+        "Including return",
+        "4–5 hours"
+      ]
+    ],
+    "stops": [
+      {
+        "name": "Lola by Buvette",
+        "address": "423 Elizabeth St, Unit 13, Burlington",
+        "details": "Start with coffee at Lola, then wander the brick lanes of Village Square. Find the red phone box tucked among the storefronts and poke into the shops before they close.",
+        "url": "https://www.instagram.com/lolacafebybuvette/",
+        "link": "Lola’s latest posts",
+        "icon": "cup"
+      },
+      {
+        "name": "Brant Street Pier",
+        "address": "Brant Street Pier, Burlington",
+        "details": "Leave the car downtown. Head towards Lake Ontario and follow the waterfront into Spencer Smith Park. The pier curves 137 metres out over the water. Go right to the end and look back at the shoreline.",
+        "url": "https://www.burlington.ca/pier",
+        "link": "Pier hours",
+        "icon": "map",
+        "mode": "walking"
+      }
+    ],
+    "note": "The driving route ends at Village Square. Use the walking directions for the pier. In December, bring gloves for the stretch out over the lake.",
+    "photo": {
+      "url": "https://assets.metrolinx.com/image/upload/s--ItGZERLc--/c_limit%2Cf_auto%2Cq_auto%2Cw_3840/v1/Images/GO/GO%20brand/Winter%202025-26/Burl_DVS",
+      "credit": "GO Transit",
+      "source": "https://www.gotransit.com/en/blog/winter-in-burlington",
+      "alt": "A red phone box and brick storefronts after snowfall at Village Square"
+    }
+  },
+  {
+    "id": "impressions",
+    "title": "Impressions Bakery Café",
+    "subtitle": "Fry pies & house-roasted coffee",
+    "area": "Listowel",
+    "kind": "Food & drink",
+    "km": 51,
+    "minutes": 45,
+    "reel": "DfurssSuMiU",
+    "creator": "@jamieharkin1",
+    "vibe": "A Saturday bakery run with a very real chance of coming home with a box on your lap. Start with a fry pie and split a doughnut.",
+    "facts": [
+      [
+        "At the bakery",
+        "30–60 min"
+      ],
+      [
+        "Best time",
+        "Morning"
+      ],
+      [
+        "Including return",
+        "2–3 hours"
+      ]
+    ],
+    "stops": [
+      {
+        "name": "The bakery counter",
+        "address": "151 Main St W, Listowel",
+        "details": "Go straight for the fry pies, little half-moons of filled pastry. Ask which flavours came out that morning and have one with the coffee they roast in-house.",
+        "url": "https://www.impressionsbakery.com/",
+        "link": "Hours & specials",
+        "icon": "cup"
+      },
+      {
+        "name": "The box for home",
+        "details": "If you’re going with friends, have everyone choose a different doughnut and cut them up to share. Check the seasonal specials before you leave Waterloo so you know what to look for.",
+        "url": "https://www.impressionsbakery.com/faqs",
+        "link": "Bakery FAQs",
+        "icon": "book"
+      }
+    ],
+    "note": "Check opening days before making this a Sunday drive. The bakery changes its hours around the holidays.",
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/64ac74694b7eb90007f4db2f/1765916066267-XXNOSMBHRDP0EJJ9LII0/unnamed%2B%282%29.jpg?format=750w",
+      "credit": "Taste London",
+      "source": "https://www.tastewfd.com/meet-the-exhibitors/impressions-bakery",
+      "alt": "A box of assorted doughnuts from Impressions Bakery"
+    }
+  },
+  {
+    "id": "la-malbaie",
+    "title": "La Malbaie",
+    "subtitle": "A Charlevoix road trip",
+    "area": "Charlevoix, Québec",
+    "kind": "Road trips",
+    "km": 1050,
+    "minutes": 720,
+    "province": "Québec",
+    "reel": "DgtZqzpAvIr",
+    "creator": "@journey.of.a.man",
+    "vibe": "The long one. Follow the St. Lawrence past Québec City to a bay where the hills come right down to the water.",
+    "facts": [
+      [
+        "Suggested stay",
+        "2–3 nights"
+      ],
+      [
+        "Bay walk",
+        "5.2 km return"
+      ],
+      [
+        "Trip length",
+        "4–5 days"
+      ]
+    ],
+    "stops": [
+      {
+        "name": "Through Montréal to Charlevoix",
+        "address": "La Malbaie, Québec",
+        "details": "Break up the drive with a night in Montréal. Continue past Québec City and take Route 138 into Charlevoix. Save the last leg for daylight so you can see the hills open up around the river.",
+        "url": "https://www.tourisme-charlevoix.com/en/businesses/ville-de-la-malbaie",
+        "link": "Explore La Malbaie",
+        "icon": "map"
+      },
+      {
+        "name": "Suggested walk to Pointe-au-Pic",
+        "address": "Parc du Quai Casgrain, La Malbaie",
+        "details": "Start at Parc du Quai Casgrain and follow the bay towards Pointe-au-Pic. At low tide you can trace the river’s path out across the flats. Leave an hour or two for the round trip, including stops for photos.",
+        "url": "https://www.tourisme-charlevoix.com/fr/blogue/marche-pointe-malbaie",
+        "link": "Waterfront walk guide (FR)",
+        "icon": "tree",
+        "mode": "separate"
+      }
+    ],
+    "note": "The drive estimate is one way before breaks. The waterfront walk is a suggested way to see the bay. The reel identifies La Malbaie without naming a specific lookout.",
+    "photo": {
+      "url": "https://cms.tourisme-charlevoix.com/files/images/_720x392_crop_center-center_none/515370/ville-la-malbaie-vue-drone-fleuve.webp",
+      "credit": "Tourisme Charlevoix",
+      "source": "https://www.tourisme-charlevoix.com/en/businesses/ville-de-la-malbaie",
+      "alt": "The lights of La Malbaie along the St. Lawrence at dusk"
+    }
   }
 ]
