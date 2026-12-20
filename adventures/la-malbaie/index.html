@@ -14,16 +14,17 @@
   <meta property="og:image" content="https://cms.tourisme-charlevoix.com/files/images/_720x392_crop_center-center_none/515370/ville-la-malbaie-vue-drone-fleuve.webp">
   <link rel="icon" type="image/png" href="../images/hobbit.png">
   <link rel="apple-touch-icon" href="../images/hobbit.png">
-  <link rel="stylesheet" href="../guide.css?v=2">
-  <script defer src="../guide.js?v=2"></script>
+  
+  <link rel="stylesheet" href="../guide.css?v=3">
+  <script defer src="../catalog.js?v=3"></script>
+  <script defer src="../guide.js?v=3"></script>
 </head>
-<body>
+<body data-view="la-malbaie">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
   <a class="brand" href="../"><img width="56" height="56" src="../images/hobbit.png" alt="">Adventures</a>
   <nav aria-label="Adventures">
-    <a href="../" id="browse"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/></svg>Field guide</a>
-    <a href="../#saved" id="saved" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg>Saved<span id="count"></span></a>
+    <a href="../" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/></svg>Guide</a><a href="../places/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Places</a><a href="../map/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3Zm7-3v15m6-12v15"/></svg>Map</a><a href="../planner/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 6 4h12l3 6v9H3Zm0 0h18m-15 4h2m8 0h2M5 19v2m14-2v2"/></svg>Planner<span id="count"></span></a><a href="../saved/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg>Saved</a>
   </nav>
 </div></header>
 <main id="main">
@@ -44,6 +45,7 @@
     <div><dt>Suggested stay</dt><dd>2–3 nights</dd></div><div><dt>Bay walk</dt><dd>5.2 km return</dd></div><div><dt>Trip length</dt><dd>4–5 days</dd></div>
   </dl>
   <p class="fine">Driving estimates are one way from Uptown Waterloo to the first stop. Allow extra time for traffic and breaks.</p>
+  <div id="estimate"></div>
   <div class="stops">
     <section class="stop">
       <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3Zm7-3v15m6-12v15"/></svg>Through Montréal to Charlevoix</h2>
@@ -58,7 +60,9 @@
       <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Parc+du+Quai+Casgrain%2C+La+Malbaie%2C+Qu%C3%A9bec%2C+Canada&amp;travelmode=driving" aria-label="Directions to Parc du Quai Casgrain, La Malbaie">Directions</a><a href="https://www.tourisme-charlevoix.com/fr/blogue/marche-pointe-malbaie">Waterfront walk guide (FR)</a></div>
     </section></div>
   <aside><h2>Field notes</h2><p>The drive estimate is one way before breaks. The waterfront walk is a suggested way to see the bay. The reel identifies La Malbaie without naming a specific lookout.</p></aside>
+  <div id="nearby"></div>
 </div></main>
+<div id="toast" role="status" hidden></div>
 <footer class="wrap">Inspired by <a href="https://www.instagram.com/reel/DgtZqzpAvIr/">@journey.of.a.man</a> · Photo via <a href="https://www.tourisme-charlevoix.com/en/businesses/ville-de-la-malbaie">Tourisme Charlevoix</a></footer>
 </body>
 </html>

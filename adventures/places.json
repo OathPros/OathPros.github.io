@@ -1,0 +1,874 @@
+[
+  {
+    "id": "camellia",
+    "city": "Waterloo",
+    "kind": "Café",
+    "price": "$",
+    "minutes": 30,
+    "lat": 43.509,
+    "lng": -80.524,
+    "km": 6,
+    "drive": 15,
+    "blurb": "A latte, a flaky croissant and a window seat for second breakfast.",
+    "vibes": [
+      "Cozy",
+      "Indoors",
+      "Food",
+      "Dates"
+    ],
+    "hours": [
+      "8-16",
+      "-",
+      "-",
+      "8-16",
+      "8-16",
+      "8-16",
+      "8-16"
+    ],
+    "name": "Camellia Bake Shop",
+    "address": "305 Northfield Dr E, Waterloo",
+    "url": "https://www.camelliabakeshop.ca/contact",
+    "notes": "Start with a latte and a look through the pastry case. If second breakfast needs to be a proper meal, try the smoked salmon croissant. Camellia lists Wednesday through Sunday hours.",
+    "photo": {
+      "url": "https://static.where-e.com/Canada/Ontario_Province/Camellia-Bake-Shop_e2c6316fc9a50c68c2cda17fb7fe5153.jpg",
+      "source": "https://camellia-bake-shop.wheree.com/",
+      "credit": "camellia-bake-shop.wheree.com",
+      "alt": "Camellia Bake Shop"
+    }
+  },
+  {
+    "id": "valley",
+    "city": "St. Jacobs",
+    "kind": "Trail",
+    "price": "Free",
+    "minutes": 65,
+    "lat": 43.539,
+    "lng": -80.55,
+    "km": 11,
+    "drive": 20,
+    "blurb": "Walk beside the Conestogo River and look for the face carved into an old oak.",
+    "vibes": [
+      "Outdoors",
+      "Weird",
+      "Dates"
+    ],
+    "hours": [],
+    "name": "Health Valley Trail",
+    "address": "35 Albert St E, St. Jacobs",
+    "url": "https://www.woolwich.ca/explore-play/recreation-programs/parks-and-trails/woolwich-trails/",
+    "notes": "The path gets muddy after rain and has no winter maintenance. Close the farm gates behind you. Give yourself extra time if you’re going all the way to the carved oak.",
+    "photo": {
+      "url": "https://www.woolwich.ca/media/alnlqkls/2023-10-19-health-valley-trail-1.jpg?format=webp&height=1200&v=1dae1eb4cf15720&width=1600",
+      "credit": "Township of Woolwich",
+      "source": "https://www.woolwich.ca/explore-play/recreation-programs/parks-and-trails/",
+      "alt": "The Conestogo River winding through the autumn trees in St. Jacobs"
+    }
+  },
+  {
+    "id": "phin",
+    "city": "Hamilton",
+    "kind": "Café",
+    "price": "$",
+    "minutes": 30,
+    "lat": 43.26252,
+    "lng": -79.89791,
+    "km": 65,
+    "drive": 60,
+    "blurb": "Espresso and a pastry on King West before a walk on the escarpment.",
+    "vibes": [
+      "Cozy",
+      "Indoors",
+      "Food",
+      "Dates"
+    ],
+    "hours": [
+      "10-14",
+      "10-16",
+      "-",
+      "-",
+      "9-16",
+      "9-16",
+      "9-16"
+    ],
+    "name": "Phin Coffee Bar",
+    "address": "791 King St W, Hamilton",
+    "url": "https://www.instagram.com/phincoffeebar/",
+    "notes": "Take a seat at Phin on King Street West for espresso and a pastry. Finish your coffee here, then drive across town to the escarpment.",
+    "photo": {
+      "url": "https://cdn.th3rdwave.coffee/processed/merchants/2Ke22t5Qvkc2W6UUdA7myKOBsYY.jpg/768x768i_2x.jpg",
+      "source": "https://www.th3rdwave.coffee/phin-coffee-bar/",
+      "credit": "th3rdwave.coffee",
+      "alt": "Phin Coffee Bar"
+    }
+  },
+  {
+    "id": "falls",
+    "city": "Ancaster",
+    "kind": "Trail",
+    "price": "$",
+    "minutes": 35,
+    "lat": 43.24062,
+    "lng": -79.96016,
+    "km": 60,
+    "drive": 55,
+    "blurb": "A short walk to a 21-metre waterfall. The small paid lot fills quickly.",
+    "vibes": [
+      "Outdoors",
+      "Dates"
+    ],
+    "hours": [],
+    "name": "Tiffany Falls",
+    "address": "Tiffany Falls Conservation Area, Wilson St E, Ancaster",
+    "url": "https://conservationhamilton.ca/conservation-areas/tiffany-falls/",
+    "notes": "The paid lot holds just 15 cars. Try a quiet weekday and check the posted time limit. If it’s full, use one of the conservation authority’s alternative lots and allow for a much longer hike.",
+    "photo": {
+      "url": "https://images.curiocity.com/uploads/2025/04/tiffany-falls.jpg?format=auto&h=653&w=980",
+      "credit": "Curiocity",
+      "source": "https://curiocity.com/tiffany-falls-conservation-area-ontario/",
+      "alt": "Tiffany Falls framed by golden leaves and layers of exposed rock"
+    }
+  },
+  {
+    "id": "peach",
+    "city": "Burlington",
+    "kind": "Café",
+    "price": "$",
+    "minutes": 25,
+    "lat": 43.314,
+    "lng": -79.847,
+    "km": 70,
+    "drive": 65,
+    "blurb": "Aldershot’s flat white stop on Plains Road. Pick up a second cup for the walk.",
+    "vibes": [
+      "Indoors",
+      "Food",
+      "Friends"
+    ],
+    "hours": [
+      "8-17",
+      "7-17",
+      "7-17",
+      "7-17",
+      "7-17",
+      "7-17",
+      "8-17"
+    ],
+    "name": "Peach Coffee Co.",
+    "address": "175 Plains Rd E, Unit 6, Burlington",
+    "url": "https://peachcoffeeco.com/pages/visit-us",
+    "notes": "Use Peach’s Aldershot café on Plains Road East for this route. Grab a flat white or a latte, then head north to the old quarry on Kerns Road.",
+    "photo": {
+      "url": "https://peachcoffeeco.com/cdn/shop/files/aldershotmag7.jpg?v=1683854848&width=750",
+      "source": "https://peachcoffeeco.com/pages/visit-us",
+      "credit": "peachcoffeeco.com",
+      "alt": "Peach Coffee Co."
+    }
+  },
+  {
+    "id": "quarry",
+    "city": "Burlington",
+    "kind": "Park",
+    "price": "Free",
+    "minutes": 55,
+    "lat": 43.34848,
+    "lng": -79.85906,
+    "km": 73,
+    "drive": 65,
+    "blurb": "Cross a marsh on the boardwalk, then climb for a view over the old quarry.",
+    "vibes": [
+      "Outdoors",
+      "Friends"
+    ],
+    "hours": [],
+    "name": "Kerncliff Park",
+    "address": "2198 Kerns Rd, Burlington",
+    "url": "https://www.burlington.ca/parks-and-facilities/details/?facilityId=TNT-COB-00000420-B28302B8-5D28-42D5-BB21-95CE8F3CFDFD",
+    "notes": "The short marsh walk and the uphill trails feel like two different outings. If everyone’s up for a climb, leave time to get back down to the Kerns Road entrance.",
+    "photo": {
+      "url": "https://nature.mcmaster.ca/app/uploads/2020/12/ba194416-be3b-48d7-8ad2-300a7144567d.jpg",
+      "credit": "Nature at McMaster",
+      "source": "https://nature.mcmaster.ca/area/kerncliff-park/",
+      "alt": "Wooden walkways crossing the marsh at Kerncliff Park"
+    }
+  },
+  {
+    "id": "corner",
+    "city": "Neustadt",
+    "kind": "Café",
+    "price": "$",
+    "minutes": 35,
+    "lat": 44.074,
+    "lng": -81.0,
+    "km": 95,
+    "drive": 85,
+    "blurb": "Something warm from the counter and a stroll past the stone buildings in Neustadt.",
+    "vibes": [
+      "Cozy",
+      "Indoors",
+      "Food",
+      "Towns"
+    ],
+    "hours": [],
+    "name": "The Corner Studio Café",
+    "address": "366 David Winkler Pkwy, Unit 2, Neustadt",
+    "url": "https://www.instagram.com/thecornerstudiocafe/",
+    "notes": "Order a latte and pick something baked at The Corner in Neustadt. Give yourself a little time to wander the village before the short drive towards Hanover.",
+    "photo": {
+      "url": "https://images.curiocity.com/uploads/2024/07/neustadt-ontario.jpg?format=auto&h=1365&w=2048",
+      "source": "https://curiocity.com/oldest-operating-brewery-neustadt-ontario/",
+      "credit": "curiocity.com",
+      "alt": "Neustadt village"
+    }
+  },
+  {
+    "id": "sulphur",
+    "city": "Hanover",
+    "kind": "Trail",
+    "price": "$",
+    "minutes": 60,
+    "lat": 44.11,
+    "lng": -81.02,
+    "km": 101,
+    "drive": 90,
+    "blurb": "Watch the trout in a cold spring. You might smell the water before you see it.",
+    "vibes": [
+      "Outdoors",
+      "Weird",
+      "Friends"
+    ],
+    "hours": [],
+    "name": "Sulphur Spring Conservation Area",
+    "address": "261123 Grey Rd 28, Hanover",
+    "url": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/sulphur-spring/",
+    "notes": "That whiff of eggs near the water comes from the sulphur underground. Parking is $5 per vehicle. Check the café’s latest post before making the drive.",
+    "photo": {
+      "url": "https://www.saugeenconservation.ca/media/mrqgox0w/2.jpg?width=3000&height=1000&v=1dccc09c16b9f20&format=webp",
+      "credit": "Saugeen Valley Conservation Authority",
+      "source": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/sulphur-spring/",
+      "alt": "Sunlight breaking through the trees beside a snowy footbridge at Sulphur Spring"
+    }
+  },
+  {
+    "id": "coastal",
+    "city": "Kintail",
+    "kind": "Café",
+    "price": "$",
+    "minutes": 35,
+    "lat": 43.98,
+    "lng": -81.72,
+    "km": 125,
+    "drive": 115,
+    "blurb": "Coffee roasted in an old country church. Check the seasonal Kintail hours first.",
+    "vibes": [
+      "Cozy",
+      "Indoors",
+      "Food",
+      "Weird"
+    ],
+    "hours": [],
+    "name": "Coastal Coffee",
+    "address": "86252 Kintail Line, Goderich",
+    "url": "https://coastalcoffeecompany.ca/",
+    "notes": "Head for the Kintail roastery in the old Presbyterian church. Ask what’s just been roasted and take a bag home. The café keeps limited seasonal hours, so check the Kintail schedule before setting out.",
+    "photo": {
+      "url": "https://www.stopsalongtheway.ca/uploads/files/Fall%202022/coastal%20coffee%20roaster.JPG",
+      "source": "https://www.stopsalongtheway.ca/coastal-coffee",
+      "credit": "stopsalongtheway.ca",
+      "alt": "Coastal Coffee"
+    }
+  },
+  {
+    "id": "island",
+    "city": "Tiverton",
+    "kind": "Trail",
+    "price": "$",
+    "minutes": 80,
+    "lat": 44.2261,
+    "lng": -81.6058,
+    "km": 155,
+    "drive": 135,
+    "blurb": "Forest trails along Lake Huron. Bring snowshoes or skis for a winter visit.",
+    "vibes": [
+      "Outdoors",
+      "Friends"
+    ],
+    "hours": [],
+    "name": "Stoney Island Conservation Area",
+    "address": "434 Bruce Rd 23, Tiverton",
+    "url": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/stoney-island/",
+    "notes": "Day access is $5 per vehicle. Check for trail repairs before you go. In winter, plan for snowshoeing or cross-country skiing and follow the marked routes. Skiers have priority.",
+    "photo": {
+      "url": "https://www.saugeenconservation.ca/media/fh5hreuz/sti2.jpg?rxy=0.5635916422350502,0.801820933417389&width=3000&height=1000&v=1dcce9afcd141d0&format=webp",
+      "credit": "Saugeen Valley Conservation Authority",
+      "source": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/stoney-island/",
+      "alt": "A hiker on the wooded path at Stoney Island"
+    }
+  },
+  {
+    "id": "frog",
+    "city": "Aylmer",
+    "kind": "Restaurant",
+    "price": "$$",
+    "minutes": 110,
+    "lat": 42.74483,
+    "lng": -81.03425,
+    "km": 110,
+    "drive": 95,
+    "blurb": "Chicken and dumplings by the pond, then a look through the pottery shop. Reserve for lunch.",
+    "vibes": [
+      "Cozy",
+      "Indoors",
+      "Food",
+      "Dates"
+    ],
+    "hours": [
+      "11-15",
+      "11-15",
+      "11-15",
+      "11-15",
+      "11-15",
+      "11-15",
+      "11-15"
+    ],
+    "name": "The Green Frog Tearoom at Pinecroft",
+    "address": "8122 Rogers Rd, Aylmer",
+    "url": "https://www.pinecroft.ca/reservations",
+    "notes": "Book ahead for lunch. Pinecroft takes same-day and next-day requests by phone at 519-773-3435. The tearoom closes for January and February, and December hours vary.",
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e610da11f98b051e5a14795/1583938407344-JS0RG2W9OCPF1BSI4QT4/Porch.jpg?format=1500w",
+      "credit": "Pinecroft",
+      "source": "https://www.pinecroft.ca/",
+      "alt": "Pinecroft’s timber dining room overlooking the woods"
+    }
+  },
+  {
+    "id": "pebbles",
+    "city": "Toronto",
+    "kind": "Bakery",
+    "price": "$",
+    "minutes": 45,
+    "lat": 43.65499,
+    "lng": -79.40013,
+    "km": 105,
+    "drive": 85,
+    "blurb": "Japanese pastries in Kensington Market. Look for the apple crumble crème brûlée in winter.",
+    "vibes": [
+      "Food",
+      "Indoors",
+      "Towns",
+      "Dates"
+    ],
+    "hours": [
+      "9-21",
+      "9-21",
+      "9-21",
+      "9-21",
+      "9-21",
+      "9-21",
+      "9-21"
+    ],
+    "name": "Little Pebbles",
+    "address": "160 Baldwin St, Unit 8, Toronto",
+    "url": "https://www.instagram.com/reel/DgnEzsORAtP/",
+    "notes": "The apple crumble crème brûlée is a limited winter special. If it’s gone, pick a pastry from the case and take a lap through the market.",
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/53c331c1e4b080b39b0c5d2b/1770335173911-Y0CPMX1ETX51GBPPON00/WhatsApp+Image+2024-03-11+at+2.44.46+PM+%281%29.jpeg?format=1500w",
+      "credit": "Little Pebbles",
+      "source": "https://little-pebbles.com/",
+      "alt": "A golden, flaky croissant at Little Pebbles"
+    }
+  },
+  {
+    "id": "lola",
+    "city": "Burlington",
+    "kind": "Café",
+    "price": "$",
+    "minutes": 60,
+    "lat": 43.3257,
+    "lng": -79.7945,
+    "km": 75,
+    "drive": 70,
+    "blurb": "Coffee among Village Square’s brick storefronts, a short walk from the lake.",
+    "vibes": [
+      "Food",
+      "Towns",
+      "Dates",
+      "Cozy",
+      "Indoors"
+    ],
+    "hours": [],
+    "name": "Lola by Buvette",
+    "address": "423 Elizabeth St, Unit 13, Burlington",
+    "url": "https://www.instagram.com/lolacafebybuvette/",
+    "notes": "Start with coffee at Lola, then wander the brick lanes of Village Square. Find the red phone box tucked among the storefronts and poke into the shops before they close.",
+    "photo": {
+      "url": "https://assets.metrolinx.com/image/upload/s--ItGZERLc--/c_limit%2Cf_auto%2Cq_auto%2Cw_3840/v1/Images/GO/GO%20brand/Winter%202025-26/Burl_DVS",
+      "credit": "GO Transit",
+      "source": "https://www.gotransit.com/en/blog/winter-in-burlington",
+      "alt": "A red phone box and brick storefronts after snowfall at Village Square"
+    }
+  },
+  {
+    "id": "pier",
+    "city": "Burlington",
+    "kind": "Landmark",
+    "price": "Free",
+    "minutes": 30,
+    "lat": 43.322,
+    "lng": -79.794,
+    "km": 75,
+    "drive": 70,
+    "blurb": "Head out over Lake Ontario for a view back towards the waterfront. Bring a windproof layer.",
+    "vibes": [
+      "Outdoors",
+      "Dates",
+      "Towns"
+    ],
+    "hours": [
+      "7-23",
+      "7-23",
+      "7-23",
+      "7-23",
+      "7-23",
+      "7-23",
+      "7-23"
+    ],
+    "name": "Brant Street Pier",
+    "address": "Brant Street Pier, Burlington",
+    "url": "https://www.burlington.ca/pier",
+    "notes": "The driving route ends at Village Square. Use the walking directions for the pier. In December, bring gloves for the stretch out over the lake.",
+    "photo": {
+      "url": "https://images.unsplash.com/photo-1649470288522-1174a6570c99?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000",
+      "source": "https://unsplash.com/photos/a-pier-that-has-a-tower-on-top-of-it-h9dR8IqTdV4",
+      "credit": "unsplash.com",
+      "alt": "Brant Street Pier"
+    }
+  },
+  {
+    "id": "pies",
+    "city": "Listowel",
+    "kind": "Bakery",
+    "price": "$",
+    "minutes": 45,
+    "lat": 43.73186,
+    "lng": -80.95376,
+    "km": 51,
+    "drive": 45,
+    "blurb": "Fry pies, doughnuts and coffee roasted in-house. Leave some room in the box for the ride back.",
+    "vibes": [
+      "Food",
+      "Indoors",
+      "Towns",
+      "Friends"
+    ],
+    "hours": [
+      "-",
+      "-",
+      "9-17",
+      "9-17",
+      "9-17",
+      "9-17",
+      "9-17"
+    ],
+    "name": "Impressions Bakery Café",
+    "address": "151 Main St W, Listowel",
+    "url": "https://www.impressionsbakery.com/",
+    "notes": "Check opening days before making this a Sunday drive. The bakery changes its hours around the holidays.",
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/64ac74694b7eb90007f4db2f/1765916066267-XXNOSMBHRDP0EJJ9LII0/unnamed%2B%282%29.jpg?format=750w",
+      "credit": "Taste London",
+      "source": "https://www.tastewfd.com/meet-the-exhibitors/impressions-bakery",
+      "alt": "A box of assorted doughnuts from Impressions Bakery"
+    }
+  },
+  {
+    "id": "bay",
+    "city": "La Malbaie",
+    "kind": "Town walk",
+    "price": "Free",
+    "minutes": 110,
+    "lat": 47.65,
+    "lng": -70.15,
+    "km": 1050,
+    "drive": 720,
+    "blurb": "Follow the St. Lawrence from the quay towards Pointe-au-Pic. Allow several days for the drive and stay.",
+    "vibes": [
+      "Towns",
+      "Outdoors",
+      "Dates"
+    ],
+    "hours": [],
+    "name": "Parc du Quai Casgrain",
+    "address": "Parc du Quai Casgrain, La Malbaie, Québec",
+    "url": "https://www.tourisme-charlevoix.com/fr/blogue/marche-pointe-malbaie",
+    "notes": "The drive estimate is one way before breaks. The waterfront walk is a suggested way to see the bay. The reel identifies La Malbaie without naming a specific lookout.",
+    "photo": {
+      "url": "https://cms.tourisme-charlevoix.com/files/images/_720x392_crop_center-center_none/515370/ville-la-malbaie-vue-drone-fleuve.webp",
+      "credit": "Tourisme Charlevoix",
+      "source": "https://www.tourisme-charlevoix.com/en/businesses/ville-de-la-malbaie",
+      "alt": "The lights of La Malbaie along the St. Lawrence at dusk"
+    }
+  },
+  {
+    "id": "bauer",
+    "city": "Waterloo",
+    "kind": "Restaurant",
+    "price": "$$",
+    "minutes": 90,
+    "lat": 43.459,
+    "lng": -80.518,
+    "km": 1,
+    "drive": 5,
+    "blurb": "A long weekend brunch or a dinner date in the old Bauer building.",
+    "vibes": [
+      "Food",
+      "Indoors",
+      "Dates",
+      "Friends"
+    ],
+    "hours": [
+      "10-23",
+      "11-23",
+      "11-23",
+      "11-23",
+      "11-24",
+      "11-24",
+      "10-24"
+    ],
+    "name": "The Bauer Kitchen",
+    "address": "187 King St S, Waterloo",
+    "url": "https://www.thebauerkitchen.ca/contact",
+    "notes": "",
+    "photo": {
+      "url": "https://imagedelivery.net/aPDHOWLzkdlEAMvg3YLQug/production-vcs5qcqdnvuyrpyvq2i9opxii38w/public",
+      "source": "https://thebauerkitchen.ca/private-events",
+      "credit": "thebauerkitchen.ca",
+      "alt": "The Bauer Kitchen"
+    }
+  },
+  {
+    "id": "stone",
+    "city": "St. Jacobs",
+    "kind": "Bakery",
+    "price": "$",
+    "minutes": 20,
+    "lat": 43.539,
+    "lng": -80.554,
+    "km": 11,
+    "drive": 20,
+    "blurb": "Stop on King Street for a butter tart or a Dutch apple pie to take home.",
+    "vibes": [
+      "Food",
+      "Towns",
+      "Indoors",
+      "Cozy"
+    ],
+    "hours": [
+      "11-17",
+      "7.5-19",
+      "7.5-19",
+      "7.5-19",
+      "7.5-19",
+      "7.5-20",
+      "7.5-20"
+    ],
+    "name": "Stone Crock Bakery",
+    "address": "1402 King St N, St. Jacobs",
+    "url": "https://www.stonecrockinc.com/bakery",
+    "notes": "",
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5c083af789c17249e7eb8404/1549563737526-CDQ6ECY0L2MEBME4J1J3/resized_1435866765main20150702-3526-y9n706.jpg",
+      "source": "https://www.stjacobsvillage.com/stone-crock-bakery",
+      "credit": "stjacobsvillage.com",
+      "alt": "Stone Crock Bakery"
+    }
+  },
+  {
+    "id": "block",
+    "city": "St. Jacobs",
+    "kind": "Brewery",
+    "price": "$$",
+    "minutes": 60,
+    "lat": 43.54,
+    "lng": -80.554,
+    "km": 11,
+    "drive": 20,
+    "blurb": "Settle in with friends at the small-batch brewery just off King Street.",
+    "vibes": [
+      "Food",
+      "Indoors",
+      "Friends",
+      "Towns"
+    ],
+    "hours": [
+      "11-19",
+      "11-20",
+      "11-20",
+      "11-20",
+      "11-21",
+      "11-22",
+      "11-21"
+    ],
+    "name": "Block Three Brewing Company",
+    "address": "1430 King St N, Unit 3, St. Jacobs",
+    "url": "https://blockthreebrewing.com/pages/contact",
+    "notes": "",
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5856bc666a49634cd55b0ba9/1634221549405-7L78JJE7GRNV09HYM1MD/block-3-brewing-st-jacobs.jpg",
+      "source": "https://www.travelingmitch.com/mostrecent/things-to-do-in-st-jacobs-ontario",
+      "credit": "travelingmitch.com",
+      "alt": "Block Three Brewing Company"
+    }
+  },
+  {
+    "id": "springs",
+    "city": "Neustadt",
+    "kind": "Brewery",
+    "price": "$$",
+    "minutes": 50,
+    "lat": 44.074907,
+    "lng": -81.003546,
+    "km": 95,
+    "drive": 85,
+    "blurb": "Step inside a stone brewery in the village. Check kitchen hours separately if you want lunch.",
+    "vibes": [
+      "Food",
+      "Indoors",
+      "Friends",
+      "Towns"
+    ],
+    "hours": [
+      "13-17",
+      "10-18",
+      "10-18",
+      "10-18",
+      "10-18",
+      "10-20",
+      "10-18"
+    ],
+    "name": "Neustadt Springs Brewery",
+    "address": "456 Jacob St, Neustadt",
+    "url": "https://neustadtsprings.com/contact-us/",
+    "notes": "",
+    "photo": {
+      "url": "https://historicplacesdays.ca/wp-content/uploads/2024/06/PXL_20230729_010814779.jpg",
+      "source": "https://historicplacesdays.ca/places/neustadt-springs-brewery/",
+      "credit": "historicplacesdays.ca",
+      "alt": "Neustadt Springs Brewery"
+    }
+  },
+  {
+    "id": "light",
+    "city": "Kincardine",
+    "kind": "Landmark",
+    "price": "Free",
+    "minutes": 30,
+    "lat": 44.17708,
+    "lng": -81.63809,
+    "km": 148,
+    "drive": 130,
+    "blurb": "Walk the harbour for a view of the lighthouse. The museum inside has separate summer hours and admission.",
+    "vibes": [
+      "Outdoors",
+      "Dates",
+      "Towns"
+    ],
+    "hours": [],
+    "name": "Kincardine Lighthouse",
+    "address": "236 Harbour St, Kincardine",
+    "url": "https://www.kincardine.ca/be-active/lighthouse/",
+    "notes": "",
+    "photo": {
+      "url": "https://www.kincardine.ca/media/exycvc0x/2026_beach-lighthouse-mackenzie-clark_07.jpg?format=webp&height=400&v=1dd041643b65f80&width=400",
+      "source": "https://www.kincardine.ca/be-active/lighthouse/",
+      "credit": "kincardine.ca",
+      "alt": "Kincardine Lighthouse"
+    }
+  },
+  {
+    "id": "memorial",
+    "city": "Listowel",
+    "kind": "Park",
+    "price": "Free",
+    "minutes": 40,
+    "lat": 43.7328,
+    "lng": -80.94333,
+    "km": 52,
+    "drive": 50,
+    "blurb": "Take your bakery box to the river for a picnic. There’s a playground if you have kids along.",
+    "vibes": [
+      "Outdoors",
+      "Towns",
+      "Friends"
+    ],
+    "hours": [],
+    "name": "Listowel Memorial Park",
+    "address": "455 Royal St E, Listowel",
+    "url": "https://www.northperth.ca/",
+    "notes": "",
+    "photo": {
+      "url": "https://d3fphkxyf5o5bm.cloudfront.net/image-resize/format%3Dwebp%2Cw%3D720/QwRY54Li1HMwD7oNfqKT2yaUw2Z0aUc9PEs0ZUPLU0",
+      "source": "https://mindtrip.ai/attraction/listowel-ontario/listowel-memorial-park/at-5Clt9Z6t",
+      "credit": "mindtrip.ai",
+      "alt": "Listowel Memorial Park"
+    }
+  },
+  {
+    "id": "springwater",
+    "city": "Aylmer",
+    "kind": "Trail",
+    "price": "$",
+    "minutes": 65,
+    "lat": 42.741,
+    "lng": -81.022,
+    "km": 110,
+    "drive": 95,
+    "blurb": "Walk off lunch on the forest trails near Pinecroft. Check the conservation area’s day fee.",
+    "vibes": [
+      "Outdoors",
+      "Friends"
+    ],
+    "hours": [],
+    "name": "Springwater Forest",
+    "address": "8079 Springwater Rd, Aylmer",
+    "url": "https://www.catfishcreek.ca/conservation-areas/springwater-forest/",
+    "notes": "",
+    "photo": {
+      "url": "https://www.elgintourism.ca/wp-content/uploads/sites/3/2025/02/springwater-4-1024x684.jpg",
+      "source": "https://www.elgintourism.ca/things-to-do/springwater-conservation-area-2/",
+      "credit": "elgintourism.ca",
+      "alt": "Springwater Forest"
+    }
+  },
+  {
+    "id": "museum",
+    "city": "La Malbaie",
+    "kind": "Museum",
+    "price": "$",
+    "minutes": 70,
+    "lat": 47.63125,
+    "lng": -70.141729,
+    "km": 1050,
+    "drive": 720,
+    "blurb": "Spend a rainy hour with the folk art of Charlevoix near the waterfront.",
+    "vibes": [
+      "Indoors",
+      "Weird",
+      "Dates"
+    ],
+    "hours": [
+      "10-16",
+      "-",
+      "-",
+      "10-17",
+      "10-17",
+      "10-17",
+      "10-16"
+    ],
+    "name": "Musée de Charlevoix",
+    "address": "10 chemin du Havre, La Malbaie, Québec",
+    "url": "https://www.museedecharlevoix.qc.ca/",
+    "notes": "",
+    "photo": {
+      "url": "https://cms.tourisme-charlevoix.com/files/images/_720xAUTO_fit_center-center_none/269144/mus%C3%A9e-charlevoix-bateau.webp",
+      "source": "https://www.tourisme-charlevoix.com/en/businesses/musee-de-charlevoix",
+      "credit": "tourisme-charlevoix.com",
+      "alt": "Musée de Charlevoix"
+    }
+  },
+  {
+    "id": "toronto",
+    "city": "Toronto",
+    "kind": "Town walk",
+    "price": "Free",
+    "minutes": 60,
+    "lat": 43.6547,
+    "lng": -79.402,
+    "km": 105,
+    "drive": 85,
+    "blurb": "Wander along Augusta Avenue for vintage shops and street food. Each shop keeps its own hours.",
+    "vibes": [
+      "Towns",
+      "Outdoors",
+      "Food",
+      "Friends"
+    ],
+    "hours": [],
+    "name": "Kensington Market",
+    "address": "Augusta Ave & Baldwin St, Toronto",
+    "url": "https://www.destinationtoronto.com/neighbourhoods/westside/kensington-market/",
+    "notes": "",
+    "photo": {
+      "url": "https://cdn.crowdriff.com/in-use/cce75e35-9648-420b-a848-9a9114d05507/500.jpg",
+      "source": "https://www.destinationtoronto.com/neighbourhoods/westside/kensington-market/",
+      "credit": "destinationtoronto.com",
+      "alt": "Kensington Market"
+    }
+  },
+  {
+    "id": "books",
+    "city": "Guelph",
+    "kind": "Bookshop",
+    "price": "$",
+    "minutes": 45,
+    "lat": 43.545,
+    "lng": -80.249,
+    "km": 29,
+    "drive": 35,
+    "blurb": "Browse the shelves on Quebec Street. Check the cinema listings before you go if you fancy a double bill.",
+    "vibes": [
+      "Indoors",
+      "Cozy",
+      "Towns",
+      "Dates"
+    ],
+    "hours": [],
+    "name": "The Bookshelf",
+    "address": "41 Quebec St, Guelph",
+    "url": "https://www.bookshelf.ca/contact-hours",
+    "notes": "",
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/550334cbe4b0e08b6885e88f/1593712611299-HQM63PLRYA5FN6UOZ91H/The%2BBookshelf%2B-%2Binterior.jpg",
+      "source": "https://www.booknetcanada.ca/blog/2020/7/2/weathering-the-covid-19-storm-the-bookshelf",
+      "credit": "booknetcanada.ca",
+      "alt": "The Bookshelf"
+    }
+  },
+  {
+    "id": "diner",
+    "city": "Kitchener",
+    "kind": "Restaurant",
+    "price": "$$",
+    "minutes": 50,
+    "lat": 43.447,
+    "lng": -80.484,
+    "km": 5,
+    "drive": 15,
+    "blurb": "A slow breakfast on Eby Street. Go early on Saturday and make a market morning of it.",
+    "vibes": [
+      "Indoors",
+      "Food",
+      "Friends",
+      "Cozy"
+    ],
+    "hours": [
+      "9-14",
+      "9-14",
+      "-",
+      "-",
+      "9-14",
+      "9-14,17-22",
+      "7-15,17-22"
+    ],
+    "name": "The Yeti",
+    "address": "14 Eby St N, Kitchener",
+    "url": "https://theyeticafe.com/",
+    "notes": "",
+    "photo": {
+      "url": "https://images.happycow.net/venues/500/94/50/hcmp94502_371175.jpeg",
+      "source": "https://www.happycow.net/reviews/the-yeti-cafe-kitchener-94502",
+      "credit": "happycow.net",
+      "alt": "The Yeti"
+    }
+  }
+]

@@ -14,16 +14,17 @@
   <meta property="og:image" content="https://assets.metrolinx.com/image/upload/s--ItGZERLc--/c_limit%2Cf_auto%2Cq_auto%2Cw_3840/v1/Images/GO/GO%20brand/Winter%202025-26/Burl_DVS">
   <link rel="icon" type="image/png" href="../images/hobbit.png">
   <link rel="apple-touch-icon" href="../images/hobbit.png">
-  <link rel="stylesheet" href="../guide.css?v=2">
-  <script defer src="../guide.js?v=2"></script>
+  
+  <link rel="stylesheet" href="../guide.css?v=3">
+  <script defer src="../catalog.js?v=3"></script>
+  <script defer src="../guide.js?v=3"></script>
 </head>
-<body>
+<body data-view="village-square">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
   <a class="brand" href="../"><img width="56" height="56" src="../images/hobbit.png" alt="">Adventures</a>
   <nav aria-label="Adventures">
-    <a href="../" id="browse"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/></svg>Field guide</a>
-    <a href="../#saved" id="saved" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg>Saved<span id="count"></span></a>
+    <a href="../" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/></svg>Guide</a><a href="../places/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Places</a><a href="../map/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3Zm7-3v15m6-12v15"/></svg>Map</a><a href="../planner/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 6 4h12l3 6v9H3Zm0 0h18m-15 4h2m8 0h2M5 19v2m14-2v2"/></svg>Planner<span id="count"></span></a><a href="../saved/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg>Saved</a>
   </nav>
 </div></header>
 <main id="main">
@@ -44,6 +45,7 @@
     <div><dt>Walk to pier</dt><dd>10–15 min</dd></div><div><dt>Exploring</dt><dd>1–2 hours</dd></div><div><dt>Including return</dt><dd>4–5 hours</dd></div>
   </dl>
   <p class="fine">Driving estimates are one way from Uptown Waterloo to the first stop. Allow extra time for traffic and breaks.</p>
+  <div id="estimate"></div>
   <div class="stops">
     <section class="stop">
       <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h14v6q0 5-5 5H8q-5 0-5-5ZM17 9h2a3 3 0 0 1 0 6h-2M6 2v2m4-2v2m4-2v2M2 22h16"/></svg>Lola by Buvette</h2>
@@ -58,7 +60,9 @@
       <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Brant+Street+Pier%2C+Burlington%2C+Ontario%2C+Canada&amp;travelmode=walking&amp;origin=423+Elizabeth+St%2C+Unit+13%2C+Burlington%2C+Ontario%2C+Canada" aria-label="Walking directions to Brant Street Pier, Burlington">Walking directions</a><a href="https://www.burlington.ca/pier">Pier hours</a></div>
     </section></div>
   <aside><h2>Field notes</h2><p>The driving route ends at Village Square. Use the walking directions for the pier. In December, bring gloves for the stretch out over the lake.</p></aside>
+  <div id="nearby"></div>
 </div></main>
+<div id="toast" role="status" hidden></div>
 <footer class="wrap">Inspired by <a href="https://www.instagram.com/reel/DghtdXKsz8l/">@ontarioweekender</a> · Photo via <a href="https://www.gotransit.com/en/blog/winter-in-burlington">GO Transit</a></footer>
 </body>
 </html>

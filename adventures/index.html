@@ -4,57 +4,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>There &amp; back | Adventures</title>
+  <title>Where to today? | Adventures</title>
   <meta name="theme-color" content="#29182f">
-  <meta name="description" content="Find cafés, hikes, bakeries and road trips from Waterloo, Ontario. Browse real photos, drive times and directions for every outing.">
+  <meta name="description" content="Plan a round trip from Waterloo. Find cafés, hikes, bakeries and road trips that fit your day.">
   <link rel="canonical" href="https://lukegagliardi.com/adventures/">
-  <meta property="og:title" content="There &amp; back | Adventures">
-  <meta property="og:description" content="Find cafés, hikes, bakeries and road trips from Waterloo, Ontario. Browse real photos, drive times and directions for every outing.">
+  <meta property="og:title" content="Where to today? | Adventures">
+  <meta property="og:description" content="Plan a round trip from Waterloo. Find cafés, hikes, bakeries and road trips that fit your day.">
   <meta property="og:url" content="https://lukegagliardi.com/adventures/">
   <meta property="og:image" content="https://lukegagliardi.com/adventures/images/guide.webp">
   <link rel="icon" type="image/png" href="./images/hobbit.png">
   <link rel="apple-touch-icon" href="./images/hobbit.png">
-  <link rel="stylesheet" href="./guide.css?v=2">
-  <script defer src="./guide.js?v=2"></script>
+  
+  <link rel="stylesheet" href="./guide.css?v=3">
+  <script defer src="./catalog.js?v=3"></script>
+  <script defer src="./guide.js?v=3"></script>
 </head>
-<body>
+<body data-view="">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
   <a class="brand" href="./"><img width="56" height="56" src="./images/hobbit.png" alt="">Adventures</a>
   <nav aria-label="Adventures">
-    <a href="./" id="browse"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/></svg>Field guide</a>
-    <a href="./#saved" id="saved" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg>Saved<span id="count"></span></a>
+    <a href="./" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/></svg>Guide</a><a href="./places/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Places</a><a href="./map/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3Zm7-3v15m6-12v15"/></svg>Map</a><a href="./planner/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 6 4h12l3 6v9H3Zm0 0h18m-15 4h2m8 0h2M5 19v2m14-2v2"/></svg>Planner<span id="count"></span></a><a href="./saved/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg>Saved</a>
   </nav>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
   <div class="eyebrow">Field guide from Waterloo</div>
-  <h1>There &amp; back</h1>
-  <p>Coffee, trails and the occasional thousand-kilometre detour.</p>
+  <h1>Where to today?</h1>
+  <p>Pick a trail, find a second breakfast or see how far you can get before dinner.</p>
+  <div class="actions"><a href="#find" class="action">Plan an adventure</a><a class="action" href="places/">Explore places</a><button class="action" id="surprise">Surprise me</button></div>
 </div></section>
-<div class="wrap">
-  <div class="filters" hidden>
-    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></svg><input type="search" id="query" placeholder="Search outings or towns" aria-label="Search outings or towns"></label>
-    <select id="kind" aria-label="Outing type">
-      <option value="">All outings</option>
-      <option>Coffee &amp; trails</option><option>Food &amp; drink</option><option>Road trips</option><option>Town walks</option>
-    </select>
-    <select id="limit" aria-label="Maximum drive to first stop">
-      <option value="">Any drive time</option>
-      <option value="30">Up to 30 min</option>
-      <option value="60">Up to 1 hour</option>
-      <option value="90">Up to 1½ hours</option>
-      <option value="120">Up to 2 hours</option>
-    </select>
-    <label class="order"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h12M3 18h6"/></svg><select aria-label="Sort outings" id="sort">
-      <option value="near">Nearest first</option>
-      <option value="far">Farthest first</option>
-      <option value="name">Name</option>
-    </select></label>
-  </div>
-  <div class="summary"><strong role="status" id="result">10 outings</strong>
-    <span>Estimated drive from Uptown Waterloo to the first stop</span>
-  </div>
+<div class="wrap" id="find">
+  <div id="controls"></div>
+  <div class="summary"><strong role="status" id="result">10 outings</strong><span id="hint">One-way drive from Waterloo</span></div>
   <div id="grid">
   <article data-id="health-valley" data-kind="Coffee &amp; trails" data-km="6" data-time="15">
     <a class="card" href="health-valley/">
@@ -185,10 +167,9 @@
       </div>
     </a>
     <button hidden class="save" data-save="la-malbaie" aria-label="Save La Malbaie" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4Z"/></svg></button>
-  </article>
-  </div>
-  <div id="empty" hidden><p></p><button class="action">Show all outings</button></div>
+  </article></div>
 </div></main>
+<div id="toast" role="status" hidden></div>
 <footer class="wrap">Adventures from <a href="https://lukegagliardi.com/">Luke Gagliardi</a></footer>
 </body>
 </html>

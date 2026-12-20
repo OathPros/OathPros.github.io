@@ -48,7 +48,11 @@
       "credit": "Township of Woolwich",
       "source": "https://www.woolwich.ca/explore-play/recreation-programs/parks-and-trails/",
       "alt": "The Conestogo River winding through the autumn trees in St. Jacobs"
-    }
+    },
+    "places": [
+      "camellia",
+      "valley"
+    ]
   },
   {
     "id": "tiffany-falls",
@@ -99,7 +103,11 @@
       "credit": "Curiocity",
       "source": "https://curiocity.com/tiffany-falls-conservation-area-ontario/",
       "alt": "Tiffany Falls framed by golden leaves and layers of exposed rock"
-    }
+    },
+    "places": [
+      "phin",
+      "falls"
+    ]
   },
   {
     "id": "kerncliff",
@@ -150,7 +158,11 @@
       "credit": "Nature at McMaster",
       "source": "https://nature.mcmaster.ca/area/kerncliff-park/",
       "alt": "Wooden walkways crossing the marsh at Kerncliff Park"
-    }
+    },
+    "places": [
+      "peach",
+      "quarry"
+    ]
   },
   {
     "id": "sulphur-spring",
@@ -201,7 +213,11 @@
       "credit": "Saugeen Valley Conservation Authority",
       "source": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/sulphur-spring/",
       "alt": "Sunlight breaking through the trees beside a snowy footbridge at Sulphur Spring"
-    }
+    },
+    "places": [
+      "corner",
+      "sulphur"
+    ]
   },
   {
     "id": "stoney-island",
@@ -252,7 +268,11 @@
       "credit": "Saugeen Valley Conservation Authority",
       "source": "https://www.saugeenconservation.ca/outdoors-recreation/outdoor-spaces/stoney-island/",
       "alt": "A hiker on the wooded path at Stoney Island"
-    }
+    },
+    "places": [
+      "coastal",
+      "island"
+    ]
   },
   {
     "id": "pinecroft",
@@ -302,7 +322,10 @@
       "credit": "Pinecroft",
       "source": "https://www.pinecroft.ca/",
       "alt": "Pinecroft’s timber dining room overlooking the woods"
-    }
+    },
+    "places": [
+      "frog"
+    ]
   },
   {
     "id": "little-pebbles",
@@ -352,7 +375,10 @@
       "credit": "Little Pebbles",
       "source": "https://little-pebbles.com/",
       "alt": "A golden, flaky croissant at Little Pebbles"
-    }
+    },
+    "places": [
+      "pebbles"
+    ]
   },
   {
     "id": "village-square",
@@ -404,7 +430,11 @@
       "credit": "GO Transit",
       "source": "https://www.gotransit.com/en/blog/winter-in-burlington",
       "alt": "A red phone box and brick storefronts after snowfall at Village Square"
-    }
+    },
+    "places": [
+      "lola",
+      "pier"
+    ]
   },
   {
     "id": "impressions",
@@ -454,7 +484,10 @@
       "credit": "Taste London",
       "source": "https://www.tastewfd.com/meet-the-exhibitors/impressions-bakery",
       "alt": "A box of assorted doughnuts from Impressions Bakery"
-    }
+    },
+    "places": [
+      "pies"
+    ]
   },
   {
     "id": "la-malbaie",
@@ -507,6 +540,9 @@
       "credit": "Tourisme Charlevoix",
       "source": "https://www.tourisme-charlevoix.com/en/businesses/ville-de-la-malbaie",
       "alt": "The lights of La Malbaie along the St. Lawrence at dusk"
-    }
+    },
+    "places": [
+      "bay"
+    ]
   }
 ]
