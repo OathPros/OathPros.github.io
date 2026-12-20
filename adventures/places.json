@@ -870,5 +870,91 @@
       "credit": "happycow.net",
       "alt": "The Yeti"
     }
+  },
+  {
+    "id": "larrys",
+    "city": "Toronto",
+    "kind": "Café",
+    "price": "$",
+    "minutes": 35,
+    "lat": 43.6413,
+    "lng": -79.434,
+    "km": 100,
+    "drive": 85,
+    "blurb": "Coffee and croissants in Parkdale. Split a second pastry with a friend before heading down Queen West.",
+    "vibes": [
+      "Indoors",
+      "Cozy",
+      "Food",
+      "Friends"
+    ],
+    "hours": [
+      "7-18",
+      "7-18",
+      "7-18",
+      "7-18",
+      "7-18",
+      "7-18",
+      "7-18"
+    ],
+    "name": "Larry’s Place",
+    "address": "1390 Queen St W, Toronto",
+    "url": "https://www.larrysworld.ca/about",
+    "notes": "Look for Larry’s Place on Queen West. Larry’s Back Pocket is a different café on Dundas West. If you’re after the exact pastry from the reel, check what’s in the case before making a special trip.",
+    "photo": {
+      "url": "https://framerusercontent.com/images/auSTx5XJU17pjvLNj9I1WBofGX0.png?height=1428&width=2178",
+      "credit": "Larry’s World",
+      "source": "https://www.larrysworld.ca/about",
+      "alt": "A small vase of flowers on the wooden counter at Larry’s Place"
+    }
+  },
+  {
+    "id": "vineland-market",
+    "city": "Vineland",
+    "kind": "Garden centre",
+    "price": "$$",
+    "minutes": 90,
+    "lat": 43.15695,
+    "lng": -79.40964,
+    "km": 115,
+    "drive": 100,
+    "blurb": "Wander a tropical greenhouse with a coffee, browse fresh flowers or stay for lunch among the plants.",
+    "vibes": [
+      "Indoors",
+      "Cozy",
+      "Food",
+      "Dates",
+      "Friends"
+    ],
+    "hours": [
+      "-",
+      "9-18.5",
+      "9-18.5",
+      "9-18.5",
+      "9-18.5",
+      "9-18.5",
+      "8.5-17"
+    ],
+    "name": "The Watering Can Flower Market",
+    "address": "3725 King St, Vineland",
+    "url": "https://thewateringcan.ca/locations/",
+    "notes": "Closed Sundays. The hours shown are for the Vineland market. The kitchen can close earlier. Reserve Garden Tea ahead and add time for a workshop. For a walk afterwards, Ball’s Falls Conservation Area is nearby at 3292 Sixth Avenue in Lincoln.",
+    "photo": {
+      "url": "https://wanderniagara.com/wp-content/uploads/2025/05/1_MG_8910-683x1024.jpg",
+      "credit": "Wander Niagara",
+      "source": "https://wanderniagara.com/partner/the-watering-can-flower-market/",
+      "alt": "The Tropical Bistro sign above the plant-filled greenhouse in Vineland"
+    },
+    "specialHours": {
+      "2026-12-24": "8.5-14",
+      "2026-12-25": "-",
+      "2026-12-26": "-",
+      "2026-12-27": "-",
+      "2026-12-28": "9-17.5",
+      "2026-12-29": "9-17.5",
+      "2026-12-30": "9-17.5",
+      "2026-12-31": "9-15",
+      "2027-01-01": "-"
+    }
   }
 ]

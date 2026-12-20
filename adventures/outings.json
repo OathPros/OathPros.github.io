@@ -544,5 +544,111 @@
     "places": [
       "bay"
     ]
+  },
+  {
+    "id": "larrys-place",
+    "title": "Larry’s Place",
+    "subtitle": "Croissants on Queen West",
+    "area": "Parkdale, Toronto",
+    "kind": "Food & drink",
+    "km": 100,
+    "minutes": 85,
+    "reel": "DfnhI6OylDF",
+    "creator": "@mattjames919",
+    "vibe": "Start a Parkdale morning with a croissant and coffee roasted in Toronto. Grab a couple of napkins before you tackle those flaky layers.",
+    "facts": [
+      [
+        "At the café",
+        "35 min"
+      ],
+      [
+        "Regular hours",
+        "7 am to 6 pm daily"
+      ],
+      [
+        "Including return",
+        "3 hr 25 min"
+      ]
+    ],
+    "stops": [
+      {
+        "icon": "cup",
+        "name": "Larry’s Place",
+        "details": "Order a croissant and ask what’s brewing. Larry’s runs its own small roastery, so you can take a bag of beans home if you like the coffee.",
+        "url": "https://www.larrysworld.ca/about",
+        "link": "Café and roastery",
+        "address": "1390 Queen St W, Toronto"
+      },
+      {
+        "icon": "pin",
+        "name": "More of Parkdale",
+        "details": "Take your coffee for a walk along Queen West. If you’re heading farther east, add Kensington Market to the planner for a second stop.",
+        "url": "../places/?place=toronto",
+        "link": "Explore Kensington Market"
+      }
+    ],
+    "note": "Look for Larry’s Place on Queen West. Larry’s Back Pocket is a different café on Dundas West. If you’re after the exact pastry from the reel, check what’s in the case before making a special trip.",
+    "photo": {
+      "url": "https://framerusercontent.com/images/auSTx5XJU17pjvLNj9I1WBofGX0.png?height=1428&width=2178",
+      "credit": "Larry’s World",
+      "source": "https://www.larrysworld.ca/about",
+      "alt": "A small vase of flowers on the wooden counter at Larry’s Place"
+    },
+    "places": [
+      "larrys"
+    ]
+  },
+  {
+    "id": "watering-can",
+    "title": "The Watering Can Flower Market",
+    "subtitle": "Coffee in a tropical greenhouse",
+    "area": "Vineland, Niagara",
+    "kind": "Food & drink",
+    "km": 115,
+    "minutes": 100,
+    "reel": "Dg5od9stM-0",
+    "creator": "@torontotwinss & @todotoronto",
+    "vibe": "A date for a grey afternoon. Take a coffee through the palms and cacti, then see which of you can make it past the succulents without buying one.",
+    "facts": [
+      [
+        "At the market",
+        "1½ hours"
+      ],
+      [
+        "Best days",
+        "Monday to Saturday"
+      ],
+      [
+        "Including return",
+        "4 hr 50 min"
+      ]
+    ],
+    "stops": [
+      {
+        "icon": "tree",
+        "name": "The Vineland greenhouse",
+        "details": "Start in the floral boutique and follow the aisles through the tropical plants. Pick up a pastry at the café counter or sit down for lunch in the greenhouse.",
+        "url": "https://thewateringcan.ca/locations/",
+        "link": "Market and holiday hours",
+        "address": "3725 King St, Vineland"
+      },
+      {
+        "icon": "cup",
+        "name": "Stay for a workshop",
+        "details": "Check the seasonal calendar before you leave. If a class catches your eye, book a spot and increase your visit time in the planner. The 90-minute estimate covers browsing and a café stop.",
+        "url": "https://thewateringcan.ca/workshops/",
+        "link": "Seasonal workshops"
+      }
+    ],
+    "note": "Closed Sundays. The hours shown are for the Vineland market. The kitchen can close earlier. Reserve Garden Tea ahead and add time for a workshop. For a walk afterwards, Ball’s Falls Conservation Area is nearby at 3292 Sixth Avenue in Lincoln.",
+    "photo": {
+      "url": "https://wanderniagara.com/wp-content/uploads/2025/05/1_MG_8910-683x1024.jpg",
+      "credit": "Wander Niagara",
+      "source": "https://wanderniagara.com/partner/the-watering-can-flower-market/",
+      "alt": "The Tropical Bistro sign above the plant-filled greenhouse in Vineland"
+    },
+    "places": [
+      "vineland-market"
+    ]
   }
 ]

@@ -78,7 +78,8 @@ function windows(p,date) {
   if(p.id==='frog'&&(md<301||[1224,1225,1226,1231].includes(md)))return []
   if(p.id==='museum'&&(md>=1221||md<=105))return []
   if(p.id==='pies'&&[1225,1226,101,102].includes(md))return []
-  let hours=p.hours[day]
+  const dateKey=[date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-')
+  let hours=p.specialHours?.[dateKey]??p.hours[day]
   if(p.id==='diner'&&date.getFullYear()===2026&&md>=1201){
     if(day===6)hours='7-15'
     if(md>=1224&&md<=1226)hours='-'
