@@ -49,7 +49,7 @@ catalog = json.dumps(dict(outings=outings,places=places),ensure_ascii=False,sepa
 
 def page(content, title, description, outing=None, section=''):
     slug = outing['id'] if outing else section
-    image = escape(outing['photo']['url']) if outing else base + 'images/guide.webp'
+    image = escape(outing['photo']['url']) if outing else base + 'images/guide.webp?v=2'
     if outing:
         pic = outing['photo']
         footer = (f'Inspired by <a href="https://www.instagram.com/reel/{outing["reel"]}/">{escape(outing["creator"])}</a>'
@@ -84,7 +84,7 @@ def page(content, title, description, outing=None, section=''):
   <link rel="icon" type="image/png" href="{prefix}images/hobbit.png">
   <link rel="apple-touch-icon" href="{prefix}images/hobbit.png">
   {leaflet}
-  <link rel="stylesheet" href="{prefix}guide.css?v=3">
+  <link rel="stylesheet" href="{prefix}guide.css?v={4 if not slug else 3}">
   <script defer src="{prefix}catalog.js?v=4"></script>
   <script defer src="{prefix}guide.js?v=4"></script>
 </head>

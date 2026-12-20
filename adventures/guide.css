@@ -24,14 +24,14 @@ nav a{height:100%;border-bottom:3px solid transparent;padding-top:3px}
 nav a[aria-current],nav a:hover{color:var(--gold);border-color:currentColor}
 #count{font-size:.86em;color:var(--gold)}
 #count:empty{display:none}
-.hero{background:linear-gradient(90deg,#25132add,#25132aab 37%,transparent 62%),#321a2d url(images/guide.webp) center 48%/cover;color:#fff5dc;border-bottom:3px solid #bb8446}
+.hero{background:linear-gradient(90deg,#29182f 0 36%,#29182fe6 40%,#29182f66 50%,transparent 58%),#29182f url(images/guide.webp?v=2) left 36vw top 40%/max(66%,845px) auto no-repeat;color:#fff5dc;border-bottom:3px solid #bb8446}
 .hero .wrap{min-height:clamp(290px,24vw,425px);display:flex;flex-direction:column;justify-content:center;padding-block:42px}
 .eyebrow,.area{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:.095em;text-transform:uppercase}
 .eyebrow{color:var(--gold);letter-spacing:.2em;gap:14px}
 .eyebrow:after{content:"";width:68px;height:8px;background:linear-gradient(currentColor,currentColor) left center/100% 1px no-repeat,linear-gradient(45deg,transparent 25%,currentColor 25% 75%,transparent 75%) right center/8px 8px no-repeat}
 h1,h2,p,dl,dd{margin:0}
 h1,h2,dd,#result{font-family:var(--serif);line-height:1.08;letter-spacing:-.04em;text-wrap:balance}
-.hero h1{font-size:clamp(56px,6.1vw,90px);font-weight:790;margin:10px 0 14px}
+.hero h1{font-size:clamp(48px,5.55vw,90px);font-weight:790;margin:10px 0 14px}
 .hero p{font-size:clamp(18px,1.45vw,22px);max-width:min(39%,39ch);text-wrap:pretty;text-shadow:0 1px 6px #2b1228}
 .filters{margin-top:30px;gap:14px}
 .search,.order{position:relative}
@@ -94,7 +94,7 @@ aside p{margin-top:10px}
 }
 @media(max-width:1040px){
   #grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hero{background-position:60% center}
+  .hero{background-position:center,left 35vw top 40%;background-size:cover,auto 115%;background-image:linear-gradient(90deg,#29182f 0 35%,#29182fc9 43%,transparent 62%),url(images/guide.webp?v=2)}
   .hero p{max-width:45%}
   .scene{height:100%;aspect-ratio:auto}
 }
@@ -103,7 +103,6 @@ aside p{margin-top:10px}
   .brand img{width:43px;height:43px}
   .bar{min-height:68px}
   nav{gap:16px;font-size:15px}
-  .hero{background-image:linear-gradient(90deg,#25132af5,#25132a90 47%,transparent 77%),url(images/guide.webp)}
   .hero h1{font-size:clamp(40px,7.5vw,55px)}
   .hero p{font-size:17px;max-width:54%}
   .hero .wrap{min-height:238px}
@@ -124,8 +123,8 @@ aside p{margin-top:10px}
   #grid{grid-template-columns:1fr}
   .bar{flex-wrap:wrap;padding-top:11px;gap:3px;justify-content:center}
   nav{width:100%;justify-content:center;gap:28px;height:46px}
-  .hero{background-image:linear-gradient(0deg,#291329 2%,#291329ef 24%,#291329cf 48%,transparent 69%),url(images/guide.webp);background-size:cover,auto 86%;background-position:center,82% top;background-repeat:no-repeat}
-  .hero .wrap{min-height:285px;padding:120px 0 22px;justify-content:end}
+  .hero{background:linear-gradient(0deg,#29182f 0 43%,transparent 70%),#29182f url(images/guide.webp?v=2) 40% top/auto 60% no-repeat}
+  .hero .wrap{min-height:285px;padding:clamp(175px,46vw,265px) 0 22px;justify-content:end}
   .hero p{max-width:34ch}
   .hero h1{font-size:clamp(37px,10.8vw,54px);margin:4px 0 8px}
   .eyebrow{font-size:11px}
@@ -265,8 +264,8 @@ dialog p{margin-block:10px}
  .tools input,.tools select,.fields select{padding-inline:8px}
 }
 @media(max-width:620px){
- .hero{background-image:linear-gradient(0deg,#291329 14%,#291329f5 33%,#291329ae 57%,transparent 76%),url(images/guide.webp);background-size:cover,auto 72%}
- .hero .wrap{padding-top:136px}
+
+
  .hero .actions{display:grid;grid-template-columns:1fr 1fr}
  .hero .actions a:first-child{grid-column:1/-1}
  .actions .action{width:auto}
@@ -280,4 +279,12 @@ dialog p{margin-block:10px}
   #controls .tools button[data-act="now"]{grid-column:1/-1}
   .heading{gap:8px}
   .bill .ribbon h2{text-wrap:pretty}
+}
+@media(min-width:621px) and (max-width:915px){
+  .hero{background-position:center,left 30vw top 36%;background-size:cover,auto 100%;background-image:linear-gradient(90deg,#29182f 0 30%,#29182fbc 43%,transparent 66%),url(images/guide.webp?v=2)}
+  .hero .wrap{padding-block:30px;min-height:clamp(250px,35vw,320px)}
+  .hero h1{font-size:5.4vw}
+  .hero p{font-size:16px;max-width:45%}
+  .hero .actions{gap:7px;margin-top:16px}
+  .hero .action{font-size:14px;padding:10px}
 }
