@@ -1,0 +1,87 @@
+:root {
+  color-scheme: dark;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #1b1518;
+  color: #f0dfc9;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button { font: inherit; cursor: pointer; }
+button:focus-visible, [tabindex="0"]:focus-visible { outline: 3px solid #f4c985; outline-offset: 3px; }
+
+.table {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: clamp(8px, 1.2vw, 18px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.heading h1 { margin: 0; font-size: clamp(20px, 2vw, 29px); font-weight: 400; line-height: 1.2; }
+.heading h1 span { color: #c19b94; font-size: .58em; font-style: italic; margin-left: .55em; white-space: nowrap; }
+.map-controls { display: flex; gap: 5px; flex-shrink: 0; }
+.map-controls button {
+  min-width: 40px;
+  min-height: 40px;
+  border: 1px solid #785b5e;
+  background: #2b2024;
+  color: #f5e4d1;
+  font-size: 23px;
+}
+.map-controls button:hover { background: #59343e; }
+.map-area { flex: 1; display: grid; place-items: center; min-width: 0; }
+.viewport {
+  width: min(100%, (100dvh - 10rem) * 1.6352);
+  aspect-ratio: 1300 / 795;
+  position: relative;
+  overflow: hidden;
+  background: #cbb394;
+  border: 1px solid #9a7d6a;
+  touch-action: none;
+}
+.map-stage { width: 100%; transform-origin: 0 0; will-change: transform; }
+.map-stage svg { display: block; width: 100%; height: auto; cursor: grab; }
+.map-stage svg:active { cursor: grabbing; }
+.map-script { font: italic 18px "Segoe Print", "Bradley Hand", Georgia, serif; fill: #5b2439; paint-order: stroke; stroke: #efdfc4; stroke-width: 5; stroke-linejoin: round; letter-spacing: .013em; pointer-events: none; }
+.map-script.small { font-size: 14px; }
+.map-note { fill: #4e3444; font: italic 16px Georgia, serif; pointer-events: none; opacity: .85; }
+.path { fill: none; stroke: #773441; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 10 13; opacity: 0; transition: opacity .2s; filter: url(#roughen); }
+.path.secondary { stroke-width: 4; stroke-dasharray: 3 11; }
+.path.active { opacity: .88; }
+.destination { pointer-events: none; }
+.destination-halo { fill: #f3deaa; opacity: .28; }
+.destination-ring { fill: #f1d8ac; stroke: #5f283e; stroke-width: 3; }
+.destination-crown { fill: #54233a; font: 700 24px Georgia, serif; }
+.lead { fill: none; stroke: #6d3241; stroke-width: 2; stroke-dasharray: 5 5; pointer-events: none; }
+.hotspot { cursor: pointer; outline: none; }
+.hotspot .outer { fill: #f7e8cfeb; stroke: #6c2a3a; stroke-width: 2.2; }
+.hotspot .inner { fill: #793b49; }
+.hotspot text { font: 700 15px Georgia, serif; fill: #f7e7d5; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.hotspot:hover .outer, .hotspot:focus .outer, .hotspot.active .outer { fill: #ffebbb; stroke-width: 4; }
+.hotspot.active .inner { fill: #4a1427; }
+.hotspot:focus-visible .outer { stroke: #211119; stroke-width: 5; }
+.offmap { fill: #f2dfc1; stroke: #81545d; stroke-width: 2; stroke-dasharray: 8 6; }
+.offmap-label { font: bold 11px Arial, sans-serif; letter-spacing: .11em; fill: #7e3d4e; pointer-events: none; }
+.route-nav { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+.route-select { min-width: 0; min-height: 54px; display: flex; align-items: center; gap: 9px; padding: 8px 10px; text-align: left; line-height: 1.2; border: 1px solid #675054; background: #292024; color: #ead9c9; }
+.route-select:hover { border-color: #d4a889; background: #38282e; }
+.route-select.active { border-color: #e2b78e; background: #56333d; color: #fff3e4; }
+.number { flex: 0 0 30px; width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid #a87c76; border-radius: 50%; color: #f1ceae; font: 700 11px Arial, sans-serif; }
+.route-select.active .number { background: #773b48; border-color: #e9c39d; }
+
+@media (max-width: 900px) {
+  .route-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .viewport { width: min(100%, (100dvh - 14rem) * 1.6352); }
+}
+@media (max-width: 520px) {
+  .table { min-height: 100vh; gap: 10px; }
+  .heading h1 { font-size: 20px; }
+  .heading h1 span { display: block; margin: 3px 0 0; }
+  .map-area { flex: 0 0 auto; }
+  .viewport { width: 100%; }
+  .route-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .route-select { min-height: 54px; font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .path { transition: none; } }

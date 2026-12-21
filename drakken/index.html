@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b1518">
+  <meta name="source" content="Dungeons of Drakkenheim, Castle Drakken grounds map">
+  <title>Castle Drakken · Six Ways In</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="map.js" defer></script>
+</head>
+<body>
+  <main class="table">
+    <header class="heading">
+      <h1>Castle Drakken <span>Six ways in</span></h1>
+      <div class="map-controls" aria-label="Map controls">
+        <button id="zoomOut" type="button" aria-label="Zoom out" title="Zoom out">−</button>
+        <button id="zoomIn" type="button" aria-label="Zoom in" title="Zoom in">+</button>
+        <button id="reset" type="button" aria-label="Reset map" title="Reset map">↺</button>
+      </div>
+    </header>
+    <div class="map-area">
+      <div class="viewport" id="viewport" tabindex="0" role="group" aria-label="Castle map. Use the zoom buttons and arrow keys to explore.">
+        <div class="map-stage" id="mapStage">
+          <svg viewBox="0 0 1300 795" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Sketch of Castle Drakken’s exterior, with six selectable approaches leading to the Royal Palace. Servants and archives share a lodge; Queen’s Park begins off map."><defs><filter id="roughen"><feTurbulence baseFrequency=".025" numOctaves="2" result="t" seed="6"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.4"/></filter></defs><image x="0" y="0" width="1300" height="795" href="castle-map.jpg" preserveAspectRatio="xMidYMid meet"/>
+<g opacity=".55" pointer-events="none"><path d="M 1177 53 l 19 26 l -19 26 l -19 -26 z M 1177 54 L 1177 104 M 1159 79 L 1195 79" fill="none" stroke="#543248" stroke-width="2"/><text x="1177" y="45" fill="#5b3c50" font-size="17" font-family="Georgia" text-anchor="middle">N</text></g>
+<g opacity=".65"><rect x="24" y="20" width="286" height="70" fill="#ead2ae" stroke="#87636d" stroke-width="1.2" transform="rotate(-2 24 20)"/><text x="48" y="52" fill="#6b2d40" font-family="Georgia" font-size="24" font-style="italic" transform="rotate(-2 48 52)">Castle Drakken</text><text x="50" y="75" fill="#725863" font-family="Arial" font-size="11" letter-spacing="2" transform="rotate(-2 50 75)">ROYAL GROUNDS</text></g>
+
+<g id="paths" aria-hidden="true">
+
+ <path class="path" data-route="road" d="M432 668 Q481 696 576 693 Q759 708 866 630 Q875 609 855 608 Q741 592 632 548 Q630 499 712 451 Q827 393 927 330 Q977 310 1018 310"/>
+ <path class="path" data-route="servants" d="M511 289 Q539 289 547 295 Q568 356 633 380 Q730 405 801 373 Q907 333 1018 310"/>
+ <path class="path" data-route="archives" d="M589 320 Q577 298 550 291 Q615 283 704 272 Q780 246 838 277 Q937 300 1018 310"/>
+ <path class="path secondary" data-route="canal" d="M1115 689 Q1139 612 1122 536 Q1120 455 1081 397 Q1040 341 1018 310"/>
+ <path class="path" data-route="air" d="M1093 238 Q1080 273 1044 290 Q1034 300 1018 310"/>
+ <path class="path" data-route="ravine" d="M897 164 Q934 179 946 232 Q958 278 1018 310"/>
+</g>
+
+<g id="palaceDestination" class="destination" aria-label="Royal Palace">
+ <title>Royal Palace</title>
+ <circle class="destination-halo" cx="1018" cy="310" r="25"/>
+ <circle class="destination-ring" cx="1018" cy="310" r="17"/>
+ <text x="1018" y="317" text-anchor="middle" class="destination-crown">♛</text>
+</g>
+<path class="lead" d="M 510 292 Q 526 285 550 291 M 588 320 Q 582 304 550 291"/>
+<g id="pins">
+ <g class="hotspot" data-route="road" role="button" tabindex="0" aria-label="The Royal Road entry at the Lower Gate" transform="translate(432 668)"><circle class="outer" r="22"/><circle class="inner" r="16"/><text y="1">I</text></g>
+ <g class="hotspot" data-route="servants" role="button" tabindex="0" aria-label="Servants’ Way, beginning at the Servants’ Lodge" transform="translate(511 289)"><circle class="outer" r="21"/><circle class="inner" r="15"/><text y="1">II</text></g>
+ <g class="hotspot" data-route="archives" role="button" tabindex="0" aria-label="Archivist’s Cut, sharing the Servants’ Lodge entrance" transform="translate(589 320)"><circle class="outer" r="21"/><circle class="inner" r="15"/><text y="1">V</text></g>
+ <g class="hotspot" data-route="ravine" role="button" tabindex="0" aria-label="Ravine Stair at the northern Overlook Tower" transform="translate(897 164)"><circle class="outer" r="21"/><circle class="inner" r="15"/><text y="1">VI</text></g>
+ <g class="hotspot" data-route="air" role="button" tabindex="0" aria-label="High Balconies, an aerial approach to the palace" transform="translate(1093 238)"><circle class="outer" r="22"/><circle class="inner" r="16"/><text y="1">IV</text></g>
+ <rect class="offmap" x="1086" y="655" width="198" height="102" rx="2" transform="rotate(-2 1180 705)"/>
+ <g class="hotspot" data-route="canal" role="button" tabindex="0" aria-label="Queen’s Park Canal off-map entry" transform="translate(1115 689)"><circle class="outer" r="21"/><circle class="inner" r="15"/><text y="1">III</text></g>
+</g>
+<g aria-hidden="true">
+ <text class="map-script small" x="337" y="638" transform="rotate(-13 337 638)">Lower Gate</text>
+ <text class="map-script small" x="364" y="250" transform="rotate(-8 364 250)">servants’ lodge</text>
+ <text class="map-script small" x="608" y="296" transform="rotate(-4 608 296)">same lodge as II</text>
+ <text class="map-script small" x="819" y="112" transform="rotate(-7 819 112)">ravine stair</text>
+ <text class="map-script small" x="1100" y="278" transform="rotate(4 1100 278)">high landing</text>
+ <text class="offmap-label" x="1140" y="681">QUEEN’S PARK</text>
+ <text class="offmap-label" x="1140" y="702">WATERFALL</text>
+ <text x="1140" y="719" font-size="12" font-style="italic" font-family="Georgia" fill="#784a59">Look behind</text>
+ <text x="1135" y="737" font-size="12" font-style="italic" font-family="Georgia" fill="#784a59">the falls.</text>
+ <text class="map-note" x="716" y="741" transform="rotate(-5 716 741)">Keep a seal handy.</text>
+</g>
+</svg>
+        </div>
+      </div>
+    </div>
+    <nav class="route-nav" aria-label="Choose a route">
+      <button class="route-select" type="button" data-route="road" aria-pressed="true"><span class="number">I</span><span>The Royal Road</span></button>
+      <button class="route-select" type="button" data-route="servants" aria-pressed="false"><span class="number">II</span><span>The Servants’ Way</span></button>
+      <button class="route-select" type="button" data-route="canal" aria-pressed="false"><span class="number">III</span><span>The Queen’s Park Canal</span></button>
+      <button class="route-select" type="button" data-route="air" aria-pressed="false"><span class="number">IV</span><span>The High Balconies</span></button>
+      <button class="route-select" type="button" data-route="archives" aria-pressed="false"><span class="number">V</span><span>The Archivist’s Cut</span></button>
+      <button class="route-select" type="button" data-route="ravine" aria-pressed="false"><span class="number">VI</span><span>The Ravine Stair</span></button>
+    </nav>
+  </main>
+</body>
+</html>
